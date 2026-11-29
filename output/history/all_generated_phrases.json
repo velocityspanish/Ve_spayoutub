@@ -18146,6 +18146,27 @@
       "transliteration": "Tran-qui-lo, ya sa-ldrá to-do bien.",
       "category": "Patience",
       "generated_at": "2026-11-29T13:38:33.107193"
+    },
+    {
+      "english": "Where is the subway entrance?",
+      "spanish": "¿Dónde está la entrada del metro?",
+      "transliteration": "Donde esta la en-trá-da del me-tro",
+      "category": "Travel",
+      "generated_at": "2026-11-29T18:50:33.898480"
+    },
+    {
+      "english": "How much is this ticket?",
+      "spanish": "¿Cuánto cuesta este billete?",
+      "transliteration": "Cuanto cues-ta es-te bi-lle-te",
+      "category": "Travel",
+      "generated_at": "2026-11-29T18:50:33.898492"
+    },
+    {
+      "english": "Do you take credit cards here?",
+      "spanish": "¿Aceptan tarjetas de crédito aquí?",
+      "transliteration": "Acep-tan tar-je-tas de cré-di-to a-ki",
+      "category": "Travel",
+      "generated_at": "2026-11-29T18:50:33.898494"
     }
   ],
   "used_english": [
@@ -21150,5 +21171,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-11-29T13:38:33.107195"
+  "last_updated": "2026-11-29T18:50:33.898496"
 }
