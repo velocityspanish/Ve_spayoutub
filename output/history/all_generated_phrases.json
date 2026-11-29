@@ -18125,6 +18125,27 @@
       "transliteration": "Te ya-mo des-pu-es de ko-mer",
       "category": "Time",
       "generated_at": "2026-11-29T03:49:46.622186"
+    },
+    {
+      "english": "Take your time, no problem.",
+      "spanish": "Tómate tu tiempo, no pasa nada.",
+      "transliteration": "Tó-ma-te tu tiem-po, no pa-sa na-da.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T13:38:33.107176"
+    },
+    {
+      "english": "Vamos despacio, que salga bien.",
+      "spanish": "Vamos despacio, que salga bien.",
+      "transliteration": "Va-mos des-pa-cio, que sa-lga bien.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T13:38:33.107191"
+    },
+    {
+      "english": "Keep calm, it will work out.",
+      "spanish": "Tranquilo, ya saldrá todo bien.",
+      "transliteration": "Tran-qui-lo, ya sa-ldrá to-do bien.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T13:38:33.107193"
     }
   ],
   "used_english": [
@@ -21129,5 +21150,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-11-29T03:49:46.622188"
+  "last_updated": "2026-11-29T13:38:33.107195"
 }
