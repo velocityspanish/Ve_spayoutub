@@ -18104,6 +18104,27 @@
       "transliteration": "Tu pue-des, sin pre-sión",
       "category": "Strength",
       "generated_at": "2026-11-28T18:22:36.124607"
+    },
+    {
+      "english": "What time is it, by any chance?",
+      "spanish": "¿Qué hora es, por casualidad?",
+      "transliteration": "Ke orra es, por ka-su-al-i-dad",
+      "category": "Time",
+      "generated_at": "2026-11-29T03:49:46.622172"
+    },
+    {
+      "english": "It's already getting late, huh?",
+      "spanish": "Ya se está haciendo tarde, ¿eh?",
+      "transliteration": "Ya se es-ta ha-ci-en-do tar-de, eh",
+      "category": "Time",
+      "generated_at": "2026-11-29T03:49:46.622185"
+    },
+    {
+      "english": "I’ll call you after lunch.",
+      "spanish": "Te llamo después de comer.",
+      "transliteration": "Te ya-mo des-pu-es de ko-mer",
+      "category": "Time",
+      "generated_at": "2026-11-29T03:49:46.622186"
     }
   ],
   "used_english": [
@@ -21108,5 +21129,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-11-28T18:22:36.124609"
+  "last_updated": "2026-11-29T03:49:46.622188"
 }
