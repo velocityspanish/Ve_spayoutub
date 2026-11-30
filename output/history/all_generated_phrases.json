@@ -18209,6 +18209,27 @@
       "transliteration": "Dilo con cariño, siempre",
       "category": "Kindness",
       "generated_at": "2026-11-30T15:51:48.846893"
+    },
+    {
+      "english": "Say it slower, and you’ll land it.",
+      "spanish": "Di despacio, y te sale.",
+      "transliteration": "Di despaa-syo, i te say-eh",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T23:33:05.103346"
+    },
+    {
+      "english": "Breathe, then try again right now.",
+      "spanish": "Respira, y vuelve a intentarlo.",
+      "transliteration": "Rees-pee-rah, i pweh-byeh ah ehn-tyen-tahr-lo",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T23:33:05.103358"
+    },
+    {
+      "english": "Small steps today, big confidence tomorrow.",
+      "spanish": "Pasos chicos hoy, confianza mañana.",
+      "transliteration": "Pah-sohs shy-kos hoy, kon-fee-ansah mah-nyah-nah",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-30T23:33:05.103360"
     }
   ],
   "used_english": [
@@ -21213,5 +21234,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-11-30T15:51:48.846895"
+  "last_updated": "2026-11-30T23:33:05.103362"
 }
