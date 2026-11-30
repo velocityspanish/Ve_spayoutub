@@ -18167,6 +18167,27 @@
       "transliteration": "Acep-tan tar-je-tas de cré-di-to a-ki",
       "category": "Travel",
       "generated_at": "2026-11-29T18:50:33.898494"
+    },
+    {
+      "english": "Keep going, you’re getting better.",
+      "spanish": "Sigue, vas mejorando.",
+      "transliteration": "Si-gue, vas me-jo-ran-do.",
+      "category": "Hope",
+      "generated_at": "2026-11-30T04:19:25.040351"
+    },
+    {
+      "english": "Small steps still count, every day.",
+      "spanish": "Los pasitos cuentan, día a día.",
+      "transliteration": "Los pa-si-tos cuen-tan, dí-a dí-a.",
+      "category": "Hope",
+      "generated_at": "2026-11-30T04:19:25.040364"
+    },
+    {
+      "english": "Don’t quit, you can do it.",
+      "spanish": "No te rindas, sí se puede.",
+      "transliteration": "No te rin-das, sí se pue-de.",
+      "category": "Hope",
+      "generated_at": "2026-11-30T04:19:25.040366"
     }
   ],
   "used_english": [
@@ -21171,5 +21192,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-11-29T18:50:33.898496"
+  "last_updated": "2026-11-30T04:19:25.040368"
 }
