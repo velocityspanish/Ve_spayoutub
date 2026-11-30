@@ -18188,6 +18188,27 @@
       "transliteration": "No te rin-das, sí se pue-de.",
       "category": "Hope",
       "generated_at": "2026-11-30T04:19:25.040366"
+    },
+    {
+      "english": "A little kindness goes a long way.",
+      "spanish": "Un poquito de amabilidad ayuda mucho.",
+      "transliteration": "Un poquitto de amabilidad ayuda mucho",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T15:51:48.846876"
+    },
+    {
+      "english": "Be kind, it costs you nothing.",
+      "spanish": "Sé amable, no te cuesta nada.",
+      "transliteration": "Sé amable, no te cuesta nada",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T15:51:48.846891"
+    },
+    {
+      "english": "Say it with kindness, always.",
+      "spanish": "Dilo con cariño, siempre.",
+      "transliteration": "Dilo con cariño, siempre",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T15:51:48.846893"
     }
   ],
   "used_english": [
@@ -21192,5 +21213,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-11-30T04:19:25.040368"
+  "last_updated": "2026-11-30T15:51:48.846895"
 }
