@@ -18251,6 +18251,27 @@
       "transliteration": "SU-el-ta e-so, ya no MÁS ren-KÓR",
       "category": "Forgiveness",
       "generated_at": "2026-12-01T11:57:49.679580"
+    },
+    {
+      "english": "Thanks, de verdad, me ayudaste muchísimo.",
+      "spanish": "Gracias, de verdad, me ayudaste muchísimo.",
+      "transliteration": "Gra-cias, de ver-dad, me a-yu-daste mu-chí-si-mo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T22:55:43.734801"
+    },
+    {
+      "english": "Gracias, te debo esta ayuda hoy.",
+      "spanish": "Gracias, te debo esta ayuda hoy.",
+      "transliteration": "Gra-cias, te de-bo es-ta ayu-da oy.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T22:55:43.734814"
+    },
+    {
+      "english": "Te agradezco mucho, gracias por el tiempo.",
+      "spanish": "Te agradezco mucho, gracias por el tiempo.",
+      "transliteration": "Te a-gra-dez-co mu-cho, gra-cias por el tiem-po.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-01T22:55:43.734816"
     }
   ],
   "used_english": [
@@ -21255,5 +21276,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-01T11:57:49.679581"
+  "last_updated": "2026-12-01T22:55:43.734818"
 }
