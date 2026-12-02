@@ -18272,6 +18272,27 @@
       "transliteration": "Te a-gra-dez-co mu-cho, gra-cias por el tiem-po.",
       "category": "Gratitude",
       "generated_at": "2026-12-01T22:55:43.734816"
+    },
+    {
+      "english": "Help! Someone call an ambulance now.",
+      "spanish": "¡Ayuda! Llamen una ambulancia ya.",
+      "transliteration": "Ai-da, lya-men una am-bu-lan-sia ya.",
+      "category": "Emergency",
+      "generated_at": "2026-12-02T08:55:38.488558"
+    },
+    {
+      "english": "Call 911 right now, please.",
+      "spanish": "Llama al 911 ya, por favor.",
+      "transliteration": "Ya-ma al nueve-u-no, ya por fa-vor.",
+      "category": "Emergency",
+      "generated_at": "2026-12-02T08:55:38.488575"
+    },
+    {
+      "english": "I'm bleeding a lot, help me.",
+      "spanish": "Estoy sangrando mucho, ayúdenme.",
+      "transliteration": "Es-toy san-gran-do mu-cho, a-yu-den-me.",
+      "category": "Emergency",
+      "generated_at": "2026-12-02T08:55:38.488576"
     }
   ],
   "used_english": [
@@ -21276,5 +21297,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-01T22:55:43.734818"
+  "last_updated": "2026-12-02T08:55:38.488578"
 }
