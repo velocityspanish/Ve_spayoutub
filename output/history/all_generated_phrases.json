@@ -18293,6 +18293,27 @@
       "transliteration": "Es-toy san-gran-do mu-cho, a-yu-den-me.",
       "category": "Emergency",
       "generated_at": "2026-12-02T08:55:38.488576"
+    },
+    {
+      "english": "Say it out loud, you’ll get it.",
+      "spanish": "Dilo en voz alta, te sale.",
+      "transliteration": "DEE-lo en VOZ al-ta, teh sa-le",
+      "category": "Motivation",
+      "generated_at": "2026-12-02T18:20:28.581377"
+    },
+    {
+      "english": "Mistakes are normal, keep going.",
+      "spanish": "Los errores pasan, sigue adelante.",
+      "transliteration": "Loh eh-RO-res pa-san, si-GEH a-delan-te",
+      "category": "Motivation",
+      "generated_at": "2026-12-02T18:20:28.581394"
+    },
+    {
+      "english": "Breathe, then answer in Spanish.",
+      "spanish": "Respira y responde en español.",
+      "transliteration": "Res-PEE-ra ee res-POHN-deh en es-pah-NYOL",
+      "category": "Motivation",
+      "generated_at": "2026-12-02T18:20:28.581395"
     }
   ],
   "used_english": [
@@ -21297,5 +21318,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-02T08:55:38.488578"
+  "last_updated": "2026-12-02T18:20:28.581396"
 }
