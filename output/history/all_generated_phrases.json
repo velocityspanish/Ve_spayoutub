@@ -18335,6 +18335,27 @@
       "transliteration": "Ya estamos listos para pedir.",
       "category": "Restaurant",
       "generated_at": "2026-12-03T04:04:12.314643"
+    },
+    {
+      "english": "What’s up, how are you doing?",
+      "spanish": "¿Qué tal, cómo vas?",
+      "transliteration": "Ke tal, komo vAs",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:48:23.882242"
+    },
+    {
+      "english": "I’m just about to leave.",
+      "spanish": "Ya me voy, en seguida salgo.",
+      "transliteration": "Ya me voy, en sin-da sal-go",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:48:23.882258"
+    },
+    {
+      "english": "No worries, it’s fine.",
+      "spanish": "No pasa nada, está bien.",
+      "transliteration": "No pa-sa na-da, es-tá bien",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-03T12:48:23.882259"
     }
   ],
   "used_english": [
@@ -21339,5 +21360,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-03T04:04:12.314645"
+  "last_updated": "2026-12-03T12:48:23.882261"
 }
