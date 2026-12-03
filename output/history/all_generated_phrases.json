@@ -18356,6 +18356,27 @@
       "transliteration": "No pa-sa na-da, es-tá bien",
       "category": "Common Expressions",
       "generated_at": "2026-12-03T12:48:23.882259"
+    },
+    {
+      "english": "Hi, how are you doing today?",
+      "spanish": "Hola, ¿cómo estás hoy?",
+      "transliteration": "Ola, como estás oi?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-03T22:12:13.647872"
+    },
+    {
+      "english": "I'm doing great, thanks for asking.",
+      "spanish": "Estoy muy bien, gracias por preguntar.",
+      "transliteration": "Estoy mui bien, grasias por pregúntar.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-03T22:12:13.647887"
+    },
+    {
+      "english": "Sorry, I didn't mean to.",
+      "spanish": "Perdón, no fue mi intención.",
+      "transliteration": "Perdón, no fue mi intension.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-03T22:12:13.647888"
     }
   ],
   "used_english": [
@@ -21360,5 +21381,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-03T12:48:23.882261"
+  "last_updated": "2026-12-03T22:12:13.647890"
 }
