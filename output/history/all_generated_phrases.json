@@ -18314,6 +18314,27 @@
       "transliteration": "Res-PEE-ra ee res-POHN-deh en es-pah-NYOL",
       "category": "Motivation",
       "generated_at": "2026-12-02T18:20:28.581395"
+    },
+    {
+      "english": "Hi, table for two, please.",
+      "spanish": "Hola, una mesa para dos, por favor.",
+      "transliteration": "Ola, una mesa para dos, por favor.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T04:04:12.314625"
+    },
+    {
+      "english": "Can we see the menu, please?",
+      "spanish": "¿Podemos ver la carta, por favor?",
+      "transliteration": "Podemos ver la kar-ta, por favor?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T04:04:12.314641"
+    },
+    {
+      "english": "We’re ready to order now.",
+      "spanish": "Ya estamos listos para pedir.",
+      "transliteration": "Ya estamos listos para pedir.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-03T04:04:12.314643"
     }
   ],
   "used_english": [
@@ -21318,5 +21339,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-02T18:20:28.581396"
+  "last_updated": "2026-12-03T04:04:12.314645"
 }
