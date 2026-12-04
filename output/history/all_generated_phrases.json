@@ -18377,6 +18377,27 @@
       "transliteration": "Perdón, no fue mi intension.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-03T22:12:13.647888"
+    },
+    {
+      "english": "Call my mom, please.",
+      "spanish": "Llámale a mi mamá, por favor.",
+      "transliteration": "Yámale a mi MA-má, por fa-VOR",
+      "category": "Family Terms",
+      "generated_at": "2026-12-04T05:25:00.978720"
+    },
+    {
+      "english": "Where is your brother?",
+      "spanish": "¿Dónde está tu hermano?",
+      "transliteration": "Don-de e-STÁ tu eR-MA-no",
+      "category": "Family Terms",
+      "generated_at": "2026-12-04T05:25:00.978732"
+    },
+    {
+      "english": "I’m going to see grandma.",
+      "spanish": "Voy a ver a la abuela.",
+      "transliteration": "Boi a BER a la a-BWE-la",
+      "category": "Family Terms",
+      "generated_at": "2026-12-04T05:25:00.978734"
     }
   ],
   "used_english": [
@@ -21381,5 +21402,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-03T22:12:13.647890"
+  "last_updated": "2026-12-04T05:25:00.978736"
 }
