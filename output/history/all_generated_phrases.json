@@ -18419,6 +18419,27 @@
       "transliteration": "Equivócate y sigue avanzando",
       "category": "Inspiration",
       "generated_at": "2026-12-04T11:36:07.199267"
+    },
+    {
+      "english": "Speak when it feels scary, tú puedes.",
+      "spanish": "Habla aunque dé miedo, tú puedes.",
+      "transliteration": "Abla aUNque dé míedo, tú pue-des",
+      "category": "Courage",
+      "generated_at": "2026-12-04T19:21:18.180696"
+    },
+    {
+      "english": "Take a breath, and go for it.",
+      "spanish": "Respira hondo, y lánzate.",
+      "transliteration": "Respí-ra ón-do, y lan-sá-te",
+      "category": "Courage",
+      "generated_at": "2026-12-04T19:21:18.180709"
+    },
+    {
+      "english": "Small pause, brave step, right now.",
+      "spanish": "Una pausa, un paso valiente, ya.",
+      "transliteration": "U-na pau-sa, un pa-so ba-len-te, ya",
+      "category": "Courage",
+      "generated_at": "2026-12-04T19:21:18.180710"
     }
   ],
   "used_english": [
@@ -21423,5 +21444,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-04T11:36:07.199269"
+  "last_updated": "2026-12-04T19:21:18.180712"
 }
