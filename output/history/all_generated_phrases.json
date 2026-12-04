@@ -18398,6 +18398,27 @@
       "transliteration": "Boi a BER a la a-BWE-la",
       "category": "Family Terms",
       "generated_at": "2026-12-04T05:25:00.978734"
+    },
+    {
+      "english": "Say it slowly, you’ll get it.",
+      "spanish": "Di despacio, ya te sale.",
+      "transliteration": "Dì despacio, ya te sale",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T11:36:07.199253"
+    },
+    {
+      "english": "Use it today, not someday.",
+      "spanish": "Úsalo hoy, no para mañana.",
+      "transliteration": "Úsalò hoy, no para mañana",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T11:36:07.199266"
+    },
+    {
+      "english": "Make mistakes, keep moving forward.",
+      "spanish": "Equivócate y sigue avanzando.",
+      "transliteration": "Equivócate y sigue avanzando",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T11:36:07.199267"
     }
   ],
   "used_english": [
@@ -21402,5 +21423,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-04T05:25:00.978736"
+  "last_updated": "2026-12-04T11:36:07.199269"
 }
