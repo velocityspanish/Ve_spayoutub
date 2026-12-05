@@ -18482,6 +18482,27 @@
       "transliteration": "E-qui-vo-ka-te, ee a-pren-de ra-pi-do",
       "category": "Creativity",
       "generated_at": "2026-12-05T13:32:44.159631"
+    },
+    {
+      "english": "Real friends show up, no matter what.",
+      "spanish": "Los amigos de verdad aparecen, pase lo que pase.",
+      "transliteration": "Lohs a-mi-gos de ver-dad a-pa-re-sen, pa-se lo que pa-se",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T18:53:42.972888"
+    },
+    {
+      "english": "I’m here for you, always.",
+      "spanish": "Estoy contigo, siempre.",
+      "transliteration": "Es-toi con-ti-go, siem-pre",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T18:53:42.972900"
+    },
+    {
+      "english": "We’ve got each other, for sure.",
+      "spanish": "Contamos el uno con el otro, seguro.",
+      "transliteration": "Con-tah-mos el u-no con el o-tro, se-gu-ro",
+      "category": "Friendship",
+      "generated_at": "2026-12-05T18:53:42.972902"
     }
   ],
   "used_english": [
@@ -21486,5 +21507,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-05T13:32:44.159633"
+  "last_updated": "2026-12-05T18:53:42.972906"
 }
