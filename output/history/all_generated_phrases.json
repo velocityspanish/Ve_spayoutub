@@ -18461,6 +18461,27 @@
       "transliteration": "PWRWEH-bah OO-nah FRAH-seh, sin pre-SYON",
       "category": "Wisdom",
       "generated_at": "2026-12-05T04:29:25.852179"
+    },
+    {
+      "english": "Try it, you can do it.",
+      "spanish": "Pruébalo, tú puedes.",
+      "transliteration": "Pru-eh-ba-lo, too pue-des",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T13:32:44.159616"
+    },
+    {
+      "english": "Say it out loud, right now.",
+      "spanish": "Dilo en voz alta, ahora.",
+      "transliteration": "Dee-lo en vohz al-ta, a-o-ra",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T13:32:44.159629"
+    },
+    {
+      "english": "Make mistakes, then learn fast.",
+      "spanish": "Equivócate, y aprende rápido.",
+      "transliteration": "E-qui-vo-ka-te, ee a-pren-de ra-pi-do",
+      "category": "Creativity",
+      "generated_at": "2026-12-05T13:32:44.159631"
     }
   ],
   "used_english": [
@@ -21465,5 +21486,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-05T04:29:25.852181"
+  "last_updated": "2026-12-05T13:32:44.159633"
 }
