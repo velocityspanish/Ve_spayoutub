@@ -18440,6 +18440,27 @@
       "transliteration": "U-na pau-sa, un pa-so ba-len-te, ya",
       "category": "Courage",
       "generated_at": "2026-12-04T19:21:18.180710"
+    },
+    {
+      "english": "Say it slowly, you'll get it.",
+      "spanish": "Dilo despacio, lo entiendes.",
+      "transliteration": "DEE-lo des-PAH-see-oh, lo en-TIEN-des",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T04:29:25.852161"
+    },
+    {
+      "english": "Pause, breathe, then speak.",
+      "spanish": "Para, respira, y habla.",
+      "transliteration": "PAH-rah, res-PEE-rah, ee ah-BLAH",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T04:29:25.852178"
+    },
+    {
+      "english": "Try one sentence, no pressure.",
+      "spanish": "Prueba una frase, sin presión.",
+      "transliteration": "PWRWEH-bah OO-nah FRAH-seh, sin pre-SYON",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T04:29:25.852179"
     }
   ],
   "used_english": [
@@ -21444,5 +21465,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-04T19:21:18.180712"
+  "last_updated": "2026-12-05T04:29:25.852181"
 }
