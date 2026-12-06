@@ -18545,6 +18545,27 @@
       "transliteration": "Di ke sí a hoy, a-zlo",
       "category": "Positive Life",
       "generated_at": "2026-12-06T13:46:06.669723"
+    },
+    {
+      "english": "Happiness starts with a simple smile.",
+      "spanish": "La felicidad empieza con una simple sonrisa.",
+      "transliteration": "La fe-lee-see-dad em-pie-sa con una sim-ple son-rí-sa",
+      "category": "Happiness",
+      "generated_at": "2026-12-06T18:50:32.569982"
+    },
+    {
+      "english": "Say it with warmth, and mean it.",
+      "spanish": "Di las cosas con cariño, y de verdad.",
+      "transliteration": "Di las co-sas con ca-rin-yo, i de ver-dad",
+      "category": "Happiness",
+      "generated_at": "2026-12-06T18:50:32.569996"
+    },
+    {
+      "english": "Let it go, keep moving forward.",
+      "spanish": "Suelta eso, y sigue para adelante.",
+      "transliteration": "Suel-ta e-so, i si-gue pa-ra a-delan-te",
+      "category": "Happiness",
+      "generated_at": "2026-12-06T18:50:32.569998"
     }
   ],
   "used_english": [
@@ -21549,5 +21570,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-06T13:46:06.669725"
+  "last_updated": "2026-12-06T18:50:32.570000"
 }
