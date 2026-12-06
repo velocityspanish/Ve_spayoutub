@@ -18503,6 +18503,27 @@
       "transliteration": "Con-tah-mos el u-no con el o-tro, se-gu-ro",
       "category": "Friendship",
       "generated_at": "2026-12-05T18:53:42.972902"
+    },
+    {
+      "english": "Let your worries fall away, right now.",
+      "spanish": "Deja que se vayan tus preocupaciones, ya.",
+      "transliteration": "De-HA que se va-yan tus preo-ku-pa-cio-nes, ya.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-06T04:01:45.146873"
+    },
+    {
+      "english": "Quiet your mind, then keep going.",
+      "spanish": "Acalma la mente, y sigue.",
+      "transliteration": "A-cal-ma la MEN-te, i SÍ-gue.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-06T04:01:45.146885"
+    },
+    {
+      "english": "Breathe slow, and soften your shoulders.",
+      "spanish": "Respira lento, y afloja los hombros.",
+      "transliteration": "Res-pí-ra LEN-to, i afLO-ha los HOM-bros.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-06T04:01:45.146887"
     }
   ],
   "used_english": [
@@ -21507,5 +21528,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-05T18:53:42.972906"
+  "last_updated": "2026-12-06T04:01:45.146889"
 }
