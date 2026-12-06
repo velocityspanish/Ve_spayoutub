@@ -18524,6 +18524,27 @@
       "transliteration": "Res-pí-ra LEN-to, i afLO-ha los HOM-bros.",
       "category": "Inner Peace",
       "generated_at": "2026-12-06T04:01:45.146887"
+    },
+    {
+      "english": "You can, take a breath now.",
+      "spanish": "Puedes, respira ahora.",
+      "transliteration": "Pwedes, res-pi-ra a-ho-ra",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T13:46:06.669709"
+    },
+    {
+      "english": "Everything will be okay, step by step.",
+      "spanish": "Todo saldrá bien, paso a paso.",
+      "transliteration": "To-do sa-l-drá bien, pa-so a pa-so",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T13:46:06.669721"
+    },
+    {
+      "english": "Say yes to today, just do it.",
+      "spanish": "Di que sí a hoy, hazlo.",
+      "transliteration": "Di ke sí a hoy, a-zlo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-06T13:46:06.669723"
     }
   ],
   "used_english": [
@@ -21528,5 +21549,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-06T04:01:45.146889"
+  "last_updated": "2026-12-06T13:46:06.669725"
 }
