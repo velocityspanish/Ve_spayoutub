@@ -18566,6 +18566,27 @@
       "transliteration": "Suel-ta e-so, i si-gue pa-ra a-delan-te",
       "category": "Happiness",
       "generated_at": "2026-12-06T18:50:32.569998"
+    },
+    {
+      "english": "Stay with me tonight, please.",
+      "spanish": "Quédate conmigo esta noche, por favor.",
+      "transliteration": "Ke-DA-te kon-MI-go es-ta NO-che, por FA-vor",
+      "category": "Love",
+      "generated_at": "2026-12-07T04:21:21.553597"
+    },
+    {
+      "english": "I can’t stop thinking about you.",
+      "spanish": "No puedo dejar de pensar en ti.",
+      "transliteration": "No PUE-do de-HAR de PEN-sar en ti",
+      "category": "Love",
+      "generated_at": "2026-12-07T04:21:21.553610"
+    },
+    {
+      "english": "You make everything feel easier.",
+      "spanish": "Tú haces que todo sea más fácil.",
+      "transliteration": "Tu A-ses ke TO-do sea mas FA-sil",
+      "category": "Love",
+      "generated_at": "2026-12-07T04:21:21.553612"
     }
   ],
   "used_english": [
@@ -21570,5 +21591,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-06T18:50:32.570000"
+  "last_updated": "2026-12-07T04:21:21.553614"
 }
