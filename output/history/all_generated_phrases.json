@@ -18608,6 +18608,27 @@
       "transliteration": "SO-lo un ca-FÉ, gra-CIAS.",
       "category": "Numbers",
       "generated_at": "2026-12-07T15:53:45.327386"
+    },
+    {
+      "english": "Hi there, how are you doing?",
+      "spanish": "¡Hola! ¿Qué tal, cómo estás?",
+      "transliteration": "O-la, ke tal, komo es-tás",
+      "category": "Greetings",
+      "generated_at": "2026-12-07T23:57:36.829529"
+    },
+    {
+      "english": "Good morning! How's everything going?",
+      "spanish": "Buenos días, ¿cómo va todo?",
+      "transliteration": "Bue-nos dí-as, komo ba to-do",
+      "category": "Greetings",
+      "generated_at": "2026-12-07T23:57:36.829541"
+    },
+    {
+      "english": "Hey! Long time no see!",
+      "spanish": "¡Ey! Hace un montón que no te veo.",
+      "transliteration": "Ey, a-se u mon-tón ke no te veo",
+      "category": "Greetings",
+      "generated_at": "2026-12-07T23:57:36.829543"
     }
   ],
   "used_english": [
@@ -21612,5 +21633,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-07T15:53:45.327388"
+  "last_updated": "2026-12-07T23:57:36.829545"
 }
