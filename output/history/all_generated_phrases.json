@@ -18587,6 +18587,27 @@
       "transliteration": "Tu A-ses ke TO-do sea mas FA-sil",
       "category": "Love",
       "generated_at": "2026-12-07T04:21:21.553612"
+    },
+    {
+      "english": "I have two tickets, please.",
+      "spanish": "Tengo dos boletos, por favor.",
+      "transliteration": "Tengo dos BO-letos, por fa-VOR.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T15:53:45.327368"
+    },
+    {
+      "english": "Give me three more, please.",
+      "spanish": "Dame tres más, por favor.",
+      "transliteration": "DA-me tres MAS, por fa-VOR.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T15:53:45.327384"
+    },
+    {
+      "english": "Just one coffee, thanks.",
+      "spanish": "Solo un café, gracias.",
+      "transliteration": "SO-lo un ca-FÉ, gra-CIAS.",
+      "category": "Numbers",
+      "generated_at": "2026-12-07T15:53:45.327386"
     }
   ],
   "used_english": [
@@ -21591,5 +21612,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-07T04:21:21.553614"
+  "last_updated": "2026-12-07T15:53:45.327388"
 }
