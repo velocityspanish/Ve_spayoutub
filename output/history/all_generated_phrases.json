@@ -18671,6 +18671,27 @@
       "transliteration": "Siéntete orgulloso, trabajaste para esto.",
       "category": "Strength",
       "generated_at": "2026-12-08T15:45:20.367570"
+    },
+    {
+      "english": "Say it now, and don’t overthink it.",
+      "spanish": "Dilo ya, y no lo pienses tanto.",
+      "transliteration": "DEE-lo ya, ee noh lo pyan-ses TAHN-to.",
+      "category": "Success",
+      "generated_at": "2026-12-08T22:01:28.292385"
+    },
+    {
+      "english": "Mistakes are part of learning, keep going.",
+      "spanish": "Los errores forman parte del aprendizaje, sigue.",
+      "transliteration": "LOHS eh-ro-res FOR-man par-te del ah-pren-dee-sah-he, SIG-gay.",
+      "category": "Success",
+      "generated_at": "2026-12-08T22:01:28.292399"
+    },
+    {
+      "english": "Focus on one word, then the next.",
+      "spanish": "Concéntrate en una palabra, y luego en otra.",
+      "transliteration": "Kon- SEN-trah-te en OO-na pah-LAH-bra, ee LWEH-go en OH-tra.",
+      "category": "Success",
+      "generated_at": "2026-12-08T22:01:28.292402"
     }
   ],
   "used_english": [
@@ -21675,5 +21696,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-08T15:45:20.367575"
+  "last_updated": "2026-12-08T22:01:28.292404"
 }
