@@ -18650,6 +18650,27 @@
       "transliteration": "No pa-sa na-da si to-da-ví-a no sé.",
       "category": "Confidence",
       "generated_at": "2026-12-08T08:19:31.006395"
+    },
+    {
+      "english": "You can take the first step now.",
+      "spanish": "Tú puedes dar el primer paso ya.",
+      "transliteration": "Tu puedes dar el primer paso ya.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T15:45:20.367553"
+    },
+    {
+      "english": "Calm down, then breathe and decide.",
+      "spanish": "Tranquilo, respira y luego decide.",
+      "transliteration": "Trankilo, respira y luego decide.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T15:45:20.367568"
+    },
+    {
+      "english": "Be proud, you worked for this.",
+      "spanish": "Siéntete orgulloso, trabajaste para esto.",
+      "transliteration": "Siéntete orgulloso, trabajaste para esto.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T15:45:20.367570"
     }
   ],
   "used_english": [
@@ -21654,5 +21675,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-08T08:19:31.006397"
+  "last_updated": "2026-12-08T15:45:20.367575"
 }
