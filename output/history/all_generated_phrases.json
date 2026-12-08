@@ -18629,6 +18629,27 @@
       "transliteration": "Ey, a-se u mon-tón ke no te veo",
       "category": "Greetings",
       "generated_at": "2026-12-07T23:57:36.829543"
+    },
+    {
+      "english": "I can learn this step by step.",
+      "spanish": "Puedo aprender esto paso a paso.",
+      "transliteration": "Puedo aprender esto paso a paso.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T08:19:31.006378"
+    },
+    {
+      "english": "Take a breath, then speak anyway.",
+      "spanish": "Respira y habla igual.",
+      "transliteration": "Res-pi-ra y ha-blai-gual.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T08:19:31.006394"
+    },
+    {
+      "english": "It’s okay if I don’t know yet.",
+      "spanish": "No pasa nada si todavía no sé.",
+      "transliteration": "No pa-sa na-da si to-da-ví-a no sé.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T08:19:31.006395"
     }
   ],
   "used_english": [
@@ -21633,5 +21654,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-07T23:57:36.829545"
+  "last_updated": "2026-12-08T08:19:31.006397"
 }
