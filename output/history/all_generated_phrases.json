@@ -18713,6 +18713,27 @@
       "transliteration": "Lo tie-nes en ASul?",
       "category": "Shopping",
       "generated_at": "2026-12-09T07:45:31.835512"
+    },
+    {
+      "english": "Is there a cheaper ticket option?",
+      "spanish": "¿Hay un billete más barato?",
+      "transliteration": "Ai ay un bilete mas barato",
+      "category": "Travel",
+      "generated_at": "2026-12-09T18:08:01.693516"
+    },
+    {
+      "english": "What time does the museum close?",
+      "spanish": "¿A qué hora cierra el museo?",
+      "transliteration": "A ke ora siarra el museo",
+      "category": "Travel",
+      "generated_at": "2026-12-09T18:08:01.693528"
+    },
+    {
+      "english": "Can I pay with my phone here?",
+      "spanish": "¿Puedo pagar con el móvil aquí?",
+      "transliteration": "Puedo pagar kon el movi l aki",
+      "category": "Travel",
+      "generated_at": "2026-12-09T18:08:01.693530"
     }
   ],
   "used_english": [
@@ -21717,5 +21738,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-09T07:45:31.835514"
+  "last_updated": "2026-12-09T18:08:01.693532"
 }
