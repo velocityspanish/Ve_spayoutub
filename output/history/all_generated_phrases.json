@@ -18692,6 +18692,27 @@
       "transliteration": "Kon- SEN-trah-te en OO-na pah-LAH-bra, ee LWEH-go en OH-tra.",
       "category": "Success",
       "generated_at": "2026-12-08T22:01:28.292402"
+    },
+    {
+      "english": "Where can I pay with card?",
+      "spanish": "¿Dónde puedo pagar con tarjeta?",
+      "transliteration": "Donde puedo pagar con TAR-hje-ta?",
+      "category": "Shopping",
+      "generated_at": "2026-12-09T07:45:31.835498"
+    },
+    {
+      "english": "How much is this, exactly?",
+      "spanish": "¿Cuánto cuesta esto, exactamente?",
+      "transliteration": "Cuanto KUES-ta es-to, ekSak-ta-men-te?",
+      "category": "Shopping",
+      "generated_at": "2026-12-09T07:45:31.835510"
+    },
+    {
+      "english": "Do you have this in blue?",
+      "spanish": "¿Lo tienes en azul?",
+      "transliteration": "Lo tie-nes en ASul?",
+      "category": "Shopping",
+      "generated_at": "2026-12-09T07:45:31.835512"
     }
   ],
   "used_english": [
@@ -21696,5 +21717,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-08T22:01:28.292404"
+  "last_updated": "2026-12-09T07:45:31.835514"
 }
