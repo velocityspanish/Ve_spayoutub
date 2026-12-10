@@ -18734,6 +18734,27 @@
       "transliteration": "Puedo pagar kon el movi l aki",
       "category": "Travel",
       "generated_at": "2026-12-09T18:08:01.693530"
+    },
+    {
+      "english": "Take it easy, step by step.",
+      "spanish": "Tranquilo, paso a paso.",
+      "transliteration": "Tran-KEE-lo, pa-so a pa-so",
+      "category": "Patience",
+      "generated_at": "2026-12-10T01:02:42.902278"
+    },
+    {
+      "english": "It'll click, just give it time.",
+      "spanish": "Ya te va a salir, con tiempo.",
+      "transliteration": "Ya te va a sa-LIR, con TIEM-po",
+      "category": "Patience",
+      "generated_at": "2026-12-10T01:02:42.902292"
+    },
+    {
+      "english": "Breathe first, then continue.",
+      "spanish": "Respira primero, luego sigue.",
+      "transliteration": "Res-PEE-ra pri-ME-ro, lue-go SIGE",
+      "category": "Patience",
+      "generated_at": "2026-12-10T01:02:42.902293"
     }
   ],
   "used_english": [
@@ -21738,5 +21759,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-09T18:08:01.693532"
+  "last_updated": "2026-12-10T01:02:42.902295"
 }
