@@ -18776,6 +18776,27 @@
       "transliteration": "Ay-oo-DEH-les, sin ah-SEHR preh-goon-tahs",
       "category": "Kindness",
       "generated_at": "2026-12-10T11:22:07.538797"
+    },
+    {
+      "english": "Keep going, and you’ll get there.",
+      "spanish": "Sigue, y ya vas a llegar.",
+      "transliteration": "SI-gue, i ya vas a lle-GAR.",
+      "category": "Hope",
+      "generated_at": "2026-12-10T20:09:58.504703"
+    },
+    {
+      "english": "You’re learning, and it shows.",
+      "spanish": "Estás aprendiendo, y se nota.",
+      "transliteration": "ES-tás aPREN-dien-do, i se NO-ta.",
+      "category": "Hope",
+      "generated_at": "2026-12-10T20:09:58.504721"
+    },
+    {
+      "english": "Mistakes don’t mean failure.",
+      "spanish": "Equivocarse no es fracasar.",
+      "transliteration": "E-qui-voCAR-se no es fra-ca-SAR.",
+      "category": "Hope",
+      "generated_at": "2026-12-10T20:09:58.504723"
     }
   ],
   "used_english": [
@@ -21780,5 +21801,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-10T11:22:07.538799"
+  "last_updated": "2026-12-10T20:09:58.504725"
 }
