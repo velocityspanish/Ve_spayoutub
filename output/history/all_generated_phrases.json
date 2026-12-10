@@ -18755,6 +18755,27 @@
       "transliteration": "Res-PEE-ra pri-ME-ro, lue-go SIGE",
       "category": "Patience",
       "generated_at": "2026-12-10T01:02:42.902293"
+    },
+    {
+      "english": "Be kind, even when you're busy.",
+      "spanish": "Sé amable, incluso cuando estés ocupado.",
+      "transliteration": "Seh AH-mah-bleh, in-soon KEE-en-do seh-ehs O-koo-pah-doh",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T11:22:07.538718"
+    },
+    {
+      "english": "A smile can brighten their day.",
+      "spanish": "Una sonrisa puede alegrarle el día.",
+      "transliteration": "Oo-nah so-REE-sah puede ah-LEGRAHR-leh el DEE-ah",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T11:22:07.538795"
+    },
+    {
+      "english": "Help them out, no questions asked.",
+      "spanish": "Ayúdales, sin hacer preguntas.",
+      "transliteration": "Ay-oo-DEH-les, sin ah-SEHR preh-goon-tahs",
+      "category": "Kindness",
+      "generated_at": "2026-12-10T11:22:07.538797"
     }
   ],
   "used_english": [
@@ -21759,5 +21780,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-10T01:02:42.902295"
+  "last_updated": "2026-12-10T11:22:07.538799"
 }
