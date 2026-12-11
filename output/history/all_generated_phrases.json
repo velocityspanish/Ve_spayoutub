@@ -18818,6 +18818,27 @@
       "transliteration": "Me di-ses ke or-a es, por fa-vor?",
       "category": "Time",
       "generated_at": "2026-12-11T03:44:04.885378"
+    },
+    {
+      "english": "I forgive, and I move on.",
+      "spanish": "Perdono, y sigo adelante.",
+      "transliteration": "Per-DО-no, ee sigo a-de-LAN-te",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T12:08:39.896891"
+    },
+    {
+      "english": "Let it go, sin más.",
+      "spanish": "Déjalo ir, sin más.",
+      "transliteration": "De-HA-lo eeɾ, sin MAHS",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T12:08:39.896902"
+    },
+    {
+      "english": "Tranquilo, yo ya solté eso.",
+      "spanish": "Tranquilo, yo ya solté eso.",
+      "transliteration": "Tran-KEE-lo, yo ya sol-TAY e-so",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-11T12:08:39.896904"
     }
   ],
   "used_english": [
@@ -21822,5 +21843,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-11T03:44:04.885380"
+  "last_updated": "2026-12-11T12:08:39.896906"
 }
