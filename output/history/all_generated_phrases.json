@@ -18839,6 +18839,27 @@
       "transliteration": "Tran-KEE-lo, yo ya sol-TAY e-so",
       "category": "Forgiveness",
       "generated_at": "2026-12-11T12:08:39.896904"
+    },
+    {
+      "english": "Speak it out loud, you can do it.",
+      "spanish": "Dilo en voz alta, tú puedes.",
+      "transliteration": "DEE-lo en VOHS ahl-tah, too pway-des",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T21:08:18.302428"
+    },
+    {
+      "english": "Slow down, your tongue learns fast.",
+      "spanish": "Baja el ritmo, la lengua aprende rápido.",
+      "transliteration": "BA-ha el RIT-mo, la LEN-gwa A-pren-de RAP-ee-do",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T21:08:18.302443"
+    },
+    {
+      "english": "Start with 'hola', then keep going.",
+      "spanish": "Empieza con 'hola' y sigue.",
+      "transliteration": "Em-PEE-sa con OH-la y SI-geh",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-11T21:08:18.302444"
     }
   ],
   "used_english": [
@@ -21843,5 +21864,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-11T12:08:39.896906"
+  "last_updated": "2026-12-11T21:08:18.302446"
 }
