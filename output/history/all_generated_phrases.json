@@ -18797,6 +18797,27 @@
       "transliteration": "E-qui-voCAR-se no es fra-ca-SAR.",
       "category": "Hope",
       "generated_at": "2026-12-10T20:09:58.504723"
+    },
+    {
+      "english": "Hey, what time is it right now?",
+      "spanish": "Oye, ¿qué hora es ahora?",
+      "transliteration": "Oye, ke or-a es a-gor-a?",
+      "category": "Time",
+      "generated_at": "2026-12-11T03:44:04.885365"
+    },
+    {
+      "english": "Do you know what time it starts?",
+      "spanish": "¿Sabes a qué hora empieza?",
+      "transliteration": "Sa-bes a ke or-a em-pie-sa?",
+      "category": "Time",
+      "generated_at": "2026-12-11T03:44:04.885376"
+    },
+    {
+      "english": "Can you tell me the time, please?",
+      "spanish": "¿Me dices qué hora es, por favor?",
+      "transliteration": "Me di-ses ke or-a es, por fa-vor?",
+      "category": "Time",
+      "generated_at": "2026-12-11T03:44:04.885378"
     }
   ],
   "used_english": [
@@ -21801,5 +21822,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-10T20:09:58.504725"
+  "last_updated": "2026-12-11T03:44:04.885380"
 }
