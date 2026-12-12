@@ -18860,6 +18860,27 @@
       "transliteration": "Em-PEE-sa con OH-la y SI-geh",
       "category": "Self Improvement",
       "generated_at": "2026-12-11T21:08:18.302444"
+    },
+    {
+      "english": "Thanks for helping me today, for real.",
+      "spanish": "Gracias por ayudarme hoy, de verdad.",
+      "transliteration": "Gra-SYAS por a-yu-DAR-me oY, de ver-DAD",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T03:37:10.928812"
+    },
+    {
+      "english": "I really appreciate you, thanks a lot.",
+      "spanish": "Te agradezco muchísimo, muchas gracias.",
+      "transliteration": "Te a-gra-de-SKO mu-CHO, MU-CHAS gra-SYAS",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T03:37:10.928823"
+    },
+    {
+      "english": "Thanks, you made my day easier.",
+      "spanish": "Gracias, me lo pusiste más fácil.",
+      "transliteration": "Gra-SYAS, me lo pu-si-STE más FÁ-sil",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T03:37:10.928824"
     }
   ],
   "used_english": [
@@ -21864,5 +21885,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-11T21:08:18.302446"
+  "last_updated": "2026-12-12T03:37:10.928827"
 }
