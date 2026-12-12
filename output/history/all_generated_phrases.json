@@ -18881,6 +18881,27 @@
       "transliteration": "Gra-SYAS, me lo pu-si-STE más FÁ-sil",
       "category": "Gratitude",
       "generated_at": "2026-12-12T03:37:10.928824"
+    },
+    {
+      "english": "Keep going, it will click soon.",
+      "spanish": "Sigue, ya va a salir.",
+      "transliteration": "Sigue, ya va a salir.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T12:23:07.244194"
+    },
+    {
+      "english": "Mistakes happen, learn and move on.",
+      "spanish": "Si te equivocas, sigue igual.",
+      "transliteration": "Si te equivocas, sigue igual.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T12:23:07.244210"
+    },
+    {
+      "english": "Speak even if you’re not perfect.",
+      "spanish": "Habla aunque no sea perfecto.",
+      "transliteration": "Habla aunque no sea perfecto.",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T12:23:07.244212"
     }
   ],
   "used_english": [
@@ -21885,5 +21906,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-12T03:37:10.928827"
+  "last_updated": "2026-12-12T12:23:07.244214"
 }
