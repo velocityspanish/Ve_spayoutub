@@ -18902,6 +18902,27 @@
       "transliteration": "Habla aunque no sea perfecto.",
       "category": "Motivation",
       "generated_at": "2026-12-12T12:23:07.244212"
+    },
+    {
+      "english": "Hey, what's the plan today?",
+      "spanish": "Ey, ¿qué plan hay hoy?",
+      "transliteration": "Ey, ke plan ai oy",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T19:54:27.014850"
+    },
+    {
+      "english": "I can’t believe that happened.",
+      "spanish": "No me lo creo, pasó de verdad.",
+      "transliteration": "No me lo creo, pasó de ver-dad",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T19:54:27.014867"
+    },
+    {
+      "english": "Hang on a second, please.",
+      "spanish": "Espera un segundo, por favor.",
+      "transliteration": "Espe-ra un se-gun-do, por fa-vor",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-12T19:54:27.014868"
     }
   ],
   "used_english": [
@@ -21906,5 +21927,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-12T12:23:07.244214"
+  "last_updated": "2026-12-12T19:54:27.014871"
 }
