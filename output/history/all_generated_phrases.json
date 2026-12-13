@@ -18923,6 +18923,27 @@
       "transliteration": "Espe-ra un se-gun-do, por fa-vor",
       "category": "Common Expressions",
       "generated_at": "2026-12-12T19:54:27.014868"
+    },
+    {
+      "english": "Good morning, how’s it going?",
+      "spanish": "Buenos días, ¿qué tal?",
+      "transliteration": "Bwenos días, ke tal?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-13T02:10:55.355653"
+    },
+    {
+      "english": "Hey, long time no see!",
+      "spanish": "¡Hola, cuánto tiempo!",
+      "transliteration": "Ola, kuánto tiémpo",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-13T02:10:55.355673"
+    },
+    {
+      "english": "What’s up, my friend?",
+      "spanish": "¿Qué pasa, amigo?",
+      "transliteration": "Ke pasa, amígo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-13T02:10:55.355674"
     }
   ],
   "used_english": [
@@ -21927,5 +21948,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-12T19:54:27.014871"
+  "last_updated": "2026-12-13T02:10:55.355676"
 }
