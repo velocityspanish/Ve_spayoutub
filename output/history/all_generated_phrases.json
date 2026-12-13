@@ -18965,6 +18965,27 @@
       "transliteration": "Tran-QUI-lo, vas bIen, des-PA-sio",
       "category": "Inspiration",
       "generated_at": "2026-12-13T10:05:24.089715"
+    },
+    {
+      "english": "Call my dad, please, right now.",
+      "spanish": "Llama a mi papá, por favor, ahora.",
+      "transliteration": "Yama a mi papa, por favor, awora.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-13T19:18:43.907189"
+    },
+    {
+      "english": "Is your sister at home?",
+      "spanish": "¿Tu hermana está en casa?",
+      "transliteration": "Tu ermana está en kasa?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-13T19:18:43.907206"
+    },
+    {
+      "english": "Tell your brother to hurry.",
+      "spanish": "Dile a tu hermano que se apure.",
+      "transliteration": "Dile a tu ermáno ke se apure.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-13T19:18:43.907208"
     }
   ],
   "used_english": [
@@ -21969,5 +21990,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-13T10:05:24.089717"
+  "last_updated": "2026-12-13T19:18:43.907210"
 }
