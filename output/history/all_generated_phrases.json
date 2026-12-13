@@ -18944,6 +18944,27 @@
       "transliteration": "Ke pasa, amígo?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-13T02:10:55.355674"
+    },
+    {
+      "english": "Nice, you understood—keep going.",
+      "spanish": "Bien, ya entendiste, sigue así.",
+      "transliteration": "BIen, ya entenDIS-te, si-gue a-sí",
+      "category": "Inspiration",
+      "generated_at": "2026-12-13T10:05:24.089700"
+    },
+    {
+      "english": "That’s it, try again right now.",
+      "spanish": "Eso es, inténtalo otra vez.",
+      "transliteration": "E-so es, in-tén-ta-lo o-tra bes",
+      "category": "Inspiration",
+      "generated_at": "2026-12-13T10:05:24.089714"
+    },
+    {
+      "english": "Slow down, you’re doing fine.",
+      "spanish": "Tranquilo, vas bien, despacio.",
+      "transliteration": "Tran-QUI-lo, vas bIen, des-PA-sio",
+      "category": "Inspiration",
+      "generated_at": "2026-12-13T10:05:24.089715"
     }
   ],
   "used_english": [
@@ -21948,5 +21969,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-13T02:10:55.355676"
+  "last_updated": "2026-12-13T10:05:24.089717"
 }
