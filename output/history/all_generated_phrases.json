@@ -19007,6 +19007,27 @@
       "transliteration": "E-ki-vo-ka-tei ko-rre-ge rá-pi-do.",
       "category": "Perseverance",
       "generated_at": "2026-12-14T02:07:58.241027"
+    },
+    {
+      "english": "Courage, even if you’re shaky today.",
+      "spanish": "Valor, aunque hoy tiembles un poco.",
+      "transliteration": "Balor, aun-que hoy tiem-bles un po-ko.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T10:52:41.409826"
+    },
+    {
+      "english": "Say it now, sin miedo.",
+      "spanish": "Di lo que piensas, sin miedo.",
+      "transliteration": "Di lo ke pien-sas, sin mie-do.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T10:52:41.409842"
+    },
+    {
+      "english": "Face it, aunque dé miedo.",
+      "spanish": "Enfréntalo, aunque dé miedo.",
+      "transliteration": "En-fren-ta-lo, aun-que dé mie-do.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T10:52:41.409844"
     }
   ],
   "used_english": [
@@ -22011,5 +22032,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-14T02:07:58.241029"
+  "last_updated": "2026-12-14T10:52:41.409846"
 }
