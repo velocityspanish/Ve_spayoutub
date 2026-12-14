@@ -19028,6 +19028,27 @@
       "transliteration": "En-fren-ta-lo, aun-que dé mie-do.",
       "category": "Courage",
       "generated_at": "2026-12-14T10:52:41.409844"
+    },
+    {
+      "english": "Hi, we’re just looking at a table.",
+      "spanish": "Hola, estamos mirando una mesa.",
+      "transliteration": "O-la, es-ta-mos mi-ran-do u-na me-sa.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T21:18:28.415325"
+    },
+    {
+      "english": "We need a table for two, please.",
+      "spanish": "Necesitamos una mesa para dos, por favor.",
+      "transliteration": "Ne-se-si-ta-mos u-na me-sa pa-ra dos, por fa-vor.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T21:18:28.415339"
+    },
+    {
+      "english": "Do you have any tables available now?",
+      "spanish": "¿Tienen mesas libres ahora?",
+      "transliteration": "Te-nien me-sas li-bres a-o-ra?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-14T21:18:28.415341"
     }
   ],
   "used_english": [
@@ -22032,5 +22053,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-14T10:52:41.409846"
+  "last_updated": "2026-12-14T21:18:28.415342"
 }
