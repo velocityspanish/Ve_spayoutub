@@ -18986,6 +18986,27 @@
       "transliteration": "Dile a tu ermáno ke se apure.",
       "category": "Family Terms",
       "generated_at": "2026-12-13T19:18:43.907208"
+    },
+    {
+      "english": "Don’t wait to feel ready.",
+      "spanish": "No esperes a estar listo.",
+      "transliteration": "No es-pe-res a es-tar lis-to.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-14T02:07:58.241009"
+    },
+    {
+      "english": "Breathe, then say it again.",
+      "spanish": "Respira y vuelve a decirlo.",
+      "transliteration": "Res-pi-rai vuel-ve a de-cir-lo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-14T02:07:58.241026"
+    },
+    {
+      "english": "Mess up, then adjust quickly.",
+      "spanish": "Equivócate y corrige rápido.",
+      "transliteration": "E-ki-vo-ka-tei ko-rre-ge rá-pi-do.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-14T02:07:58.241027"
     }
   ],
   "used_english": [
@@ -21990,5 +22011,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-13T19:18:43.907210"
+  "last_updated": "2026-12-14T02:07:58.241029"
 }
