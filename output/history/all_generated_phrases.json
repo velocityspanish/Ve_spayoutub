@@ -19070,6 +19070,27 @@
       "transliteration": "Lo es-tás lo-GRAN-do, aUN-que sea im-per-fec-to",
       "category": "Wisdom",
       "generated_at": "2026-12-15T07:53:16.913226"
+    },
+    {
+      "english": "Help, I feel like I'm going to faint.",
+      "spanish": "Ayúdame, me voy a desmayar.",
+      "transliteration": "Ayú-dame, me voy a des-ma-yar.",
+      "category": "Emergency",
+      "generated_at": "2026-12-15T16:54:56.602634"
+    },
+    {
+      "english": "Someone please call emergency services.",
+      "spanish": "¿Alguien puede llamar emergencias?",
+      "transliteration": "¿Al-guien pue-de lla-mar e-mer-gen-cias?",
+      "category": "Emergency",
+      "generated_at": "2026-12-15T16:54:56.602650"
+    },
+    {
+      "english": "I think I broke my arm, help.",
+      "spanish": "Creo que me fracturé el brazo, ayúdame.",
+      "transliteration": "Creo que me frac-tu-ré el bra-zo, ayú-da-me.",
+      "category": "Emergency",
+      "generated_at": "2026-12-15T16:54:56.602653"
     }
   ],
   "used_english": [
@@ -22074,5 +22095,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-15T07:53:16.913228"
+  "last_updated": "2026-12-15T16:54:56.602656"
 }
