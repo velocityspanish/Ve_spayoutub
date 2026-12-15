@@ -19049,6 +19049,27 @@
       "transliteration": "Te-nien me-sas li-bres a-o-ra?",
       "category": "Restaurant",
       "generated_at": "2026-12-14T21:18:28.415341"
+    },
+    {
+      "english": "Speak now, and keep it simple.",
+      "spanish": "Habla ahora, y mantenlo simple.",
+      "transliteration": "A-Bla a-NO-ra, y maN-te-ni-lo SIM-ple",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T07:53:16.913213"
+    },
+    {
+      "english": "Breathe, relax, then say it.",
+      "spanish": "Respira, relájate, y dila.",
+      "transliteration": "Res-PEE-ra, re-laa-a-te, y DEE-la",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T07:53:16.913224"
+    },
+    {
+      "english": "You’re doing it, even imperfectly.",
+      "spanish": "Lo estás logrando, aunque sea imperfecto.",
+      "transliteration": "Lo es-tás lo-GRAN-do, aUN-que sea im-per-fec-to",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T07:53:16.913226"
     }
   ],
   "used_english": [
@@ -22053,5 +22074,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-14T21:18:28.415342"
+  "last_updated": "2026-12-15T07:53:16.913228"
 }
