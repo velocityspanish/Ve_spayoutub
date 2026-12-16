@@ -19175,6 +19175,27 @@
       "transliteration": "Ven acá, te extraño muchísimo",
       "category": "Love",
       "generated_at": "2026-12-16T15:31:24.845921"
+    },
+    {
+      "english": "Gracias por estar, de verdad.",
+      "spanish": "Gracias por estar, de verdad.",
+      "transliteration": "Gracias por estar, de verdad",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T20:00:48.128436"
+    },
+    {
+      "english": "Te entiendo, y estoy contigo.",
+      "spanish": "Te entiendo, y estoy contigo.",
+      "transliteration": "Te entiendo, y estoy contigo",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T20:00:48.128449"
+    },
+    {
+      "english": "Cuando caigas, te levanto.",
+      "spanish": "Cuando caigas, te levanto.",
+      "transliteration": "Cuando caigas, te levanto",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T20:00:48.128451"
     }
   ],
   "used_english": [
@@ -22179,5 +22200,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-16T15:31:24.845922"
+  "last_updated": "2026-12-16T20:00:48.128453"
 }
