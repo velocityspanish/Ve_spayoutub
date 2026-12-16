@@ -19091,6 +19091,27 @@
       "transliteration": "Creo que me frac-tu-ré el bra-zo, ayú-da-me.",
       "category": "Emergency",
       "generated_at": "2026-12-15T16:54:56.602653"
+    },
+    {
+      "english": "Say it, then correct yourself kindly.",
+      "spanish": "Dilo y corrígete con cariño.",
+      "transliteration": "Di-loi ko-rri-he-te kon ká-ri-ño",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T00:35:45.938368"
+    },
+    {
+      "english": "Start small, and keep going today.",
+      "spanish": "Empieza con poco, sigue hoy.",
+      "transliteration": "Em-pie-sa kon po-ko, si-gue oy",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T00:35:45.938381"
+    },
+    {
+      "english": "Breathe, relax, and speak anyway.",
+      "spanish": "Respira, relájate, y habla igual.",
+      "transliteration": "Res-pi-ra, re-la-ja-te, i a-blai-gwal",
+      "category": "Creativity",
+      "generated_at": "2026-12-16T00:35:45.938383"
     }
   ],
   "used_english": [
@@ -22095,5 +22116,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-15T16:54:56.602656"
+  "last_updated": "2026-12-16T00:35:45.938385"
 }
