@@ -19154,6 +19154,27 @@
       "transliteration": "Solo tres, por favor",
       "category": "Numbers",
       "generated_at": "2026-12-16T10:15:23.170014"
+    },
+    {
+      "english": "I love you, don’t forget it.",
+      "spanish": "Te amo, no lo olvides.",
+      "transliteration": "Te amo, no lo olvides",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:31:24.845905"
+    },
+    {
+      "english": "I’m crazy about you, for real.",
+      "spanish": "Estoy loco por ti, en serio.",
+      "transliteration": "Estoy loco por ti, en serio",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:31:24.845919"
+    },
+    {
+      "english": "Come here, I miss you so much.",
+      "spanish": "Ven acá, te extraño muchísimo.",
+      "transliteration": "Ven acá, te extraño muchísimo",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:31:24.845921"
     }
   ],
   "used_english": [
@@ -22158,5 +22179,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-16T10:15:23.170016"
+  "last_updated": "2026-12-16T15:31:24.845922"
 }
