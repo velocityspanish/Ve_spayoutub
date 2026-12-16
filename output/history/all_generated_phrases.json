@@ -19133,6 +19133,27 @@
       "transliteration": "No pa-sa na-da, no a-ce-fal-ta co-rrer.",
       "category": "Inner Peace",
       "generated_at": "2026-12-16T04:50:10.744198"
+    },
+    {
+      "english": "Can I get one more, please?",
+      "spanish": "¿Me das uno más, por favor?",
+      "transliteration": "Me das uno mas, por favor",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T10:15:23.170000"
+    },
+    {
+      "english": "I'll take two, thanks.",
+      "spanish": "Me quedo con dos, gracias.",
+      "transliteration": "Me quedo con dos, gracias",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T10:15:23.170012"
+    },
+    {
+      "english": "Just three, please.",
+      "spanish": "Solo tres, por favor.",
+      "transliteration": "Solo tres, por favor",
+      "category": "Numbers",
+      "generated_at": "2026-12-16T10:15:23.170014"
     }
   ],
   "used_english": [
@@ -22137,5 +22158,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-16T04:50:10.744200"
+  "last_updated": "2026-12-16T10:15:23.170016"
 }
