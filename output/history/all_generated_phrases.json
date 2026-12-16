@@ -19112,6 +19112,27 @@
       "transliteration": "Res-pi-ra, re-la-ja-te, i a-blai-gwal",
       "category": "Creativity",
       "generated_at": "2026-12-16T00:35:45.938383"
+    },
+    {
+      "english": "Take a slow breath, just for you.",
+      "spanish": "Respira lento, solo para ti.",
+      "transliteration": "Res-pi-ra len-to, so-lo pa-ra ti.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T04:50:10.744184"
+    },
+    {
+      "english": "Let go, no te quedes enganchado.",
+      "spanish": "Suelta, no te quedes enganchado.",
+      "transliteration": "Sue l-ta, no te ke-des en-gan-cha-do.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T04:50:10.744196"
+    },
+    {
+      "english": "It’s okay, you don’t have to rush.",
+      "spanish": "No pasa nada, no hace falta correr.",
+      "transliteration": "No pa-sa na-da, no a-ce-fal-ta co-rrer.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T04:50:10.744198"
     }
   ],
   "used_english": [
@@ -22116,5 +22137,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-16T00:35:45.938385"
+  "last_updated": "2026-12-16T04:50:10.744200"
 }
