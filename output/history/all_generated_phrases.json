@@ -19196,6 +19196,27 @@
       "transliteration": "Cuando caigas, te levanto",
       "category": "Friendship",
       "generated_at": "2026-12-16T20:00:48.128451"
+    },
+    {
+      "english": "You’ve got this, keep going, okay?",
+      "spanish": "Tú puedes, sigue, ¿vale?",
+      "transliteration": "Tu pue-des, si-gue, va-le?",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T03:20:34.214599"
+    },
+    {
+      "english": "Take a breath, and start again.",
+      "spanish": "Respira, y vuelve a empezar.",
+      "transliteration": "Res-pi-ra, i vuel-ve a em-pe-zar.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T03:20:34.214614"
+    },
+    {
+      "english": "Today counts, do it anyway.",
+      "spanish": "Hoy cuenta, hazlo igual.",
+      "transliteration": "Oi cuen-ta, a-sloi-gual.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-17T03:20:34.214616"
     }
   ],
   "used_english": [
@@ -22200,5 +22221,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-16T20:00:48.128453"
+  "last_updated": "2026-12-17T03:20:34.214618"
 }
