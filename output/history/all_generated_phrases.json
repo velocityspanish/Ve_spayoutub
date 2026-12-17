@@ -19217,6 +19217,27 @@
       "transliteration": "Oi cuen-ta, a-sloi-gual.",
       "category": "Positive Life",
       "generated_at": "2026-12-17T03:20:34.214616"
+    },
+    {
+      "english": "Smile first, happiness follows naturally.",
+      "spanish": "Sonríe primero, la felicidad llega sola.",
+      "transliteration": "Soñríe primero, la felicidad llega sola.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T11:07:19.255658"
+    },
+    {
+      "english": "Say it kindly, and you’ll feel better.",
+      "spanish": "Dilo con cariño, y te sentirás mejor.",
+      "transliteration": "Dilo con cariño, y te sentirás mejor.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T11:07:19.255670"
+    },
+    {
+      "english": "Take a breath, let the good in.",
+      "spanish": "Respira, deja entrar lo bueno.",
+      "transliteration": "Respira, deja entrar lo bueno.",
+      "category": "Happiness",
+      "generated_at": "2026-12-17T11:07:19.255672"
     }
   ],
   "used_english": [
@@ -22221,5 +22242,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-17T03:20:34.214618"
+  "last_updated": "2026-12-17T11:07:19.255674"
 }
