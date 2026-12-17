@@ -19238,6 +19238,27 @@
       "transliteration": "Respira, deja entrar lo bueno.",
       "category": "Happiness",
       "generated_at": "2026-12-17T11:07:19.255672"
+    },
+    {
+      "english": "Hello! How’s it going today?",
+      "spanish": "¡Hola! ¿Qué tal hoy?",
+      "transliteration": "O-la, ke tal oi",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T17:56:02.094630"
+    },
+    {
+      "english": "Hi, nice to meet you, really.",
+      "spanish": "Hola, un gusto conocerte, de verdad.",
+      "transliteration": "O-la, un gus-to kono-ser-te, de ver-dad",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T17:56:02.094641"
+    },
+    {
+      "english": "Good afternoon, hope you’re doing well.",
+      "spanish": "Buenas tardes, espero que estés bien.",
+      "transliteration": "Bue-nas tar-des, es-pe-ro ke es-tes bien",
+      "category": "Greetings",
+      "generated_at": "2026-12-17T17:56:02.094643"
     }
   ],
   "used_english": [
@@ -22242,5 +22263,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-17T11:07:19.255674"
+  "last_updated": "2026-12-17T17:56:02.094645"
 }
