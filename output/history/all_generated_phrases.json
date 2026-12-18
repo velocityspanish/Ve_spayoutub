@@ -19259,6 +19259,27 @@
       "transliteration": "Bue-nas tar-des, es-pe-ro ke es-tes bien",
       "category": "Greetings",
       "generated_at": "2026-12-17T17:56:02.094643"
+    },
+    {
+      "english": "Start with one sentence, speak it today.",
+      "spanish": "Empieza con una frase, dilo hoy.",
+      "transliteration": "Em-PYE-sa con u-na FRA-se, di-lo OY",
+      "category": "Success",
+      "generated_at": "2026-12-18T02:30:35.216571"
+    },
+    {
+      "english": "Slow down, your Spanish will sound better.",
+      "spanish": "Tranquilo, tu español sonará mejor.",
+      "transliteration": "Tran-KEE-lo, tu es-PAN-yol so-NA-ra ME-hor",
+      "category": "Success",
+      "generated_at": "2026-12-18T02:30:35.216582"
+    },
+    {
+      "english": "Practice in small steps, keep moving.",
+      "spanish": "Practica en pasos cortos, sigue.",
+      "transliteration": "PRAK-ti-ka en PAS-os KOR-tos, SIG-ge",
+      "category": "Success",
+      "generated_at": "2026-12-18T02:30:35.216584"
     }
   ],
   "used_english": [
@@ -22263,5 +22284,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-17T17:56:02.094645"
+  "last_updated": "2026-12-18T02:30:35.216586"
 }
