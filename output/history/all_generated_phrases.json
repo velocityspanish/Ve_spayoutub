@@ -19301,6 +19301,27 @@
       "transliteration": "Vuel-ve a in-ten-TAR-lo, MIS-ma FRA-se, dis-TIN-to RIT-mo.",
       "category": "Confidence",
       "generated_at": "2026-12-18T10:41:32.238889"
+    },
+    {
+      "english": "Patience, que ya va saliendo.",
+      "spanish": "Ten paciencia, ya va saliendo.",
+      "transliteration": "Ten pa-sien-sia, ya va sa-lien-do",
+      "category": "Patience",
+      "generated_at": "2026-12-18T16:27:04.647429"
+    },
+    {
+      "english": "Even slow is still moving forward.",
+      "spanish": "Aunque vaya despacio, avanzas igual.",
+      "transliteration": "Aun-que va-ya des-pa-cio, a-van-zas i-gual",
+      "category": "Patience",
+      "generated_at": "2026-12-18T16:27:04.647448"
+    },
+    {
+      "english": "Let it settle in, then you go.",
+      "spanish": "Deja que se asiente, y sigues.",
+      "transliteration": "De-ja que se a-sien-te, y si-gues",
+      "category": "Patience",
+      "generated_at": "2026-12-18T16:27:04.647450"
     }
   ],
   "used_english": [
@@ -22305,5 +22326,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-18T10:41:32.238891"
+  "last_updated": "2026-12-18T16:27:04.647452"
 }
