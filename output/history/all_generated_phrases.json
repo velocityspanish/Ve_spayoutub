@@ -19280,6 +19280,27 @@
       "transliteration": "PRAK-ti-ka en PAS-os KOR-tos, SIG-ge",
       "category": "Success",
       "generated_at": "2026-12-18T02:30:35.216584"
+    },
+    {
+      "english": "Hey, you’ve got this, don’t overthink.",
+      "spanish": "Ey, tú puedes, no lo pienses tanto.",
+      "transliteration": "Ey, tu PUEDES, no lo pienses TAN-to.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:41:32.238871"
+    },
+    {
+      "english": "Say it now, you can fix it later.",
+      "spanish": "Di eso ya, y luego lo corriges.",
+      "transliteration": "Di e-so YA, y lue-go lo co-RRI-ges.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:41:32.238887"
+    },
+    {
+      "english": "Try again, same sentence, different rhythm.",
+      "spanish": "Vuelve a intentarlo, misma frase, distinto ritmo.",
+      "transliteration": "Vuel-ve a in-ten-TAR-lo, MIS-ma FRA-se, dis-TIN-to RIT-mo.",
+      "category": "Confidence",
+      "generated_at": "2026-12-18T10:41:32.238889"
     }
   ],
   "used_english": [
@@ -22284,5 +22305,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-18T02:30:35.216586"
+  "last_updated": "2026-12-18T10:41:32.238891"
 }
