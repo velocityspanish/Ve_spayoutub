@@ -19385,6 +19385,27 @@
       "transliteration": "Ai wai-fai en la habita-sion",
       "category": "Travel",
       "generated_at": "2026-12-19T10:13:00.607784"
+    },
+    {
+      "english": "Try it, even if it feels messy.",
+      "spanish": "Prueba, aunque salga medio raro.",
+      "transliteration": "Prue-ba, aun-que sal-ga me-dio ra-ro",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-19T15:33:45.921675"
+    },
+    {
+      "english": "Speak slowly, you’ll stop stressing.",
+      "spanish": "Habla despacio, y se te pasa.",
+      "transliteration": "A-bla des-pa-cio, y se te pa-sa",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-19T15:33:45.921692"
+    },
+    {
+      "english": "Make peace with mistakes, keep going.",
+      "spanish": "Haz las paces con los errores, sigue.",
+      "transliteration": "A-zé las pa-ces con los e-rro-res, si-gue",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-19T15:33:45.921694"
     }
   ],
   "used_english": [
@@ -22389,5 +22410,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-19T10:13:00.607786"
+  "last_updated": "2026-12-19T15:33:45.921696"
 }
