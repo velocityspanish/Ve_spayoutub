@@ -19364,6 +19364,27 @@
       "transliteration": "Di sí al es-fuer-zo, no a la per-fe-cción.",
       "category": "Strength",
       "generated_at": "2026-12-19T04:46:53.649870"
+    },
+    {
+      "english": "I’d like a room for two nights.",
+      "spanish": "Quisiera una habitación para dos noches.",
+      "transliteration": "Kisiera una habita-sion para dos noches",
+      "category": "Travel",
+      "generated_at": "2026-12-19T10:13:00.607770"
+    },
+    {
+      "english": "Is breakfast included in the price?",
+      "spanish": "¿El desayuno está incluido en el precio?",
+      "transliteration": "El desayuno esta in-kluido en el pre-sio",
+      "category": "Travel",
+      "generated_at": "2026-12-19T10:13:00.607782"
+    },
+    {
+      "english": "Do you have Wi‑Fi in the room?",
+      "spanish": "¿Hay Wi‑Fi en la habitación?",
+      "transliteration": "Ai wai-fai en la habita-sion",
+      "category": "Travel",
+      "generated_at": "2026-12-19T10:13:00.607784"
     }
   ],
   "used_english": [
@@ -22368,5 +22389,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-19T04:46:53.649872"
+  "last_updated": "2026-12-19T10:13:00.607786"
 }
