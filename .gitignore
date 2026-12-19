@@ -60,3 +60,5 @@ background.png
 output/history/
 scene_storybook/preview.html
 *.pyc
+
+scene_grove/preview.html
