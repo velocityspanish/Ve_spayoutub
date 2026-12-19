@@ -19322,6 +19322,27 @@
       "transliteration": "De-ja que se a-sien-te, y si-gues",
       "category": "Patience",
       "generated_at": "2026-12-18T16:27:04.647450"
+    },
+    {
+      "english": "You can do it, poco a poco.",
+      "spanish": "Puedes con eso, poco a poco.",
+      "transliteration": "Pue-des kon e-so, po-ko a po-ko",
+      "category": "Hope",
+      "generated_at": "2026-12-19T02:20:06.491535"
+    },
+    {
+      "english": "Keep going, even if it’s slow.",
+      "spanish": "Sigue, aunque vaya despacio.",
+      "transliteration": "Si-ghe, aun-ke va-ya des-pa-sio",
+      "category": "Hope",
+      "generated_at": "2026-12-19T02:20:06.491547"
+    },
+    {
+      "english": "Breathe, you’ve got time.",
+      "spanish": "Respira, todavía tienes tiempo.",
+      "transliteration": "Res-pi-ra, to-da-via tie-nes tiem-po",
+      "category": "Hope",
+      "generated_at": "2026-12-19T02:20:06.491549"
     }
   ],
   "used_english": [
@@ -22326,5 +22347,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-18T16:27:04.647452"
+  "last_updated": "2026-12-19T02:20:06.491551"
 }
