@@ -19343,6 +19343,27 @@
       "transliteration": "Res-pi-ra, to-da-via tie-nes tiem-po",
       "category": "Hope",
       "generated_at": "2026-12-19T02:20:06.491549"
+    },
+    {
+      "english": "Take a breath, then move forward.",
+      "spanish": "Respira, y sigue adelante.",
+      "transliteration": "Respi-ra, y si-gue a-de-lan-te.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T04:46:53.649850"
+    },
+    {
+      "english": "Be brave, even if it’s small.",
+      "spanish": "Sé valiente, aunque sea poquito.",
+      "transliteration": "Se va-lien-te, aun-que sea po-qui-to.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T04:46:53.649868"
+    },
+    {
+      "english": "Say yes to effort, not perfection.",
+      "spanish": "Di sí al esfuerzo, no a la perfección.",
+      "transliteration": "Di sí al es-fuer-zo, no a la per-fe-cción.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T04:46:53.649870"
     }
   ],
   "used_english": [
@@ -22347,5 +22368,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-19T02:20:06.491551"
+  "last_updated": "2026-12-19T04:46:53.649872"
 }
