@@ -19406,6 +19406,27 @@
       "transliteration": "A-zé las pa-ces con los e-rro-res, si-gue",
       "category": "Self Improvement",
       "generated_at": "2026-12-19T15:33:45.921694"
+    },
+    {
+      "english": "What’s the time, please?",
+      "spanish": "¿A qué hora es, por favor?",
+      "transliteration": "A ke orra es por favor",
+      "category": "Time",
+      "generated_at": "2026-12-20T02:00:22.015662"
+    },
+    {
+      "english": "Is it early or late?",
+      "spanish": "¿Está temprano o ya es tarde?",
+      "transliteration": "Esta temprano o ya es tarde",
+      "category": "Time",
+      "generated_at": "2026-12-20T02:00:22.015679"
+    },
+    {
+      "english": "Do you know the hour?",
+      "spanish": "¿Sabes la hora?",
+      "transliteration": "Sabes la orra",
+      "category": "Time",
+      "generated_at": "2026-12-20T02:00:22.015681"
     }
   ],
   "used_english": [
@@ -22410,5 +22431,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-19T15:33:45.921696"
+  "last_updated": "2026-12-20T02:00:22.015683"
 }
