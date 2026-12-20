@@ -19427,6 +19427,27 @@
       "transliteration": "Sabes la orra",
       "category": "Time",
       "generated_at": "2026-12-20T02:00:22.015681"
+    },
+    {
+      "english": "Thanks, it really helped me a lot.",
+      "spanish": "Gracias, de verdad me ayudaste un montón.",
+      "transliteration": "Gra-sias, de ver-dad me ayu-daste un mon-tón.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T10:17:07.987786"
+    },
+    {
+      "english": "I appreciate you, gracias por todo hoy.",
+      "spanish": "Te lo agradezco, gracias por todo hoy.",
+      "transliteration": "Te lo a-gra-dez-co, gra-sias por to-do oi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T10:17:07.987798"
+    },
+    {
+      "english": "Thank you, I’m grateful for your time.",
+      "spanish": "Gracias, aprecio mucho tu tiempo.",
+      "transliteration": "Gra-sias, a-pre-cio mu-cho tu tiem-po.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-20T10:17:07.987800"
     }
   ],
   "used_english": [
@@ -22431,5 +22452,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-20T02:00:22.015683"
+  "last_updated": "2026-12-20T10:17:07.987802"
 }
