@@ -19448,6 +19448,27 @@
       "transliteration": "Gra-sias, a-pre-cio mu-cho tu tiem-po.",
       "category": "Gratitude",
       "generated_at": "2026-12-20T10:17:07.987800"
+    },
+    {
+      "english": "Quick question, can you help me?",
+      "spanish": "Oye, una pregunta, ¿me ayudas?",
+      "transliteration": "Oye, una pregun-ta, me ayu-das?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-20T15:46:26.822825"
+    },
+    {
+      "english": "I’ll be there in a minute.",
+      "spanish": "Ya voy, en un minuto.",
+      "transliteration": "Ya voy, en un mi-nu-to.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-20T15:46:26.822841"
+    },
+    {
+      "english": "Sorry, I lost track of time.",
+      "spanish": "Perdón, se me pasó la hora.",
+      "transliteration": "Per-dón, se me pa-só la o-ra.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-20T15:46:26.822843"
     }
   ],
   "used_english": [
@@ -22452,5 +22473,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-20T10:17:07.987802"
+  "last_updated": "2026-12-20T15:46:26.822845"
 }
