@@ -19490,6 +19490,27 @@
       "transliteration": "Don-de es-ta el ba-ño?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-21T02:20:35.468523"
+    },
+    {
+      "english": "I forgive, for my own peace.",
+      "spanish": "Perdono, por mi paz.",
+      "transliteration": "Perdono, por mi paz.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-21T12:05:02.412878"
+    },
+    {
+      "english": "I let it go, de verdad.",
+      "spanish": "Lo suelto de verdad.",
+      "transliteration": "Lo suelto de verdad.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-21T12:05:02.412891"
+    },
+    {
+      "english": "With perdón, I unclench my heart.",
+      "spanish": "Con perdón, me suelto el pecho.",
+      "transliteration": "Con perdón, me suelto el pecho.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-21T12:05:02.412893"
     }
   ],
   "used_english": [
@@ -22494,5 +22515,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-21T02:20:35.468525"
+  "last_updated": "2026-12-21T12:05:02.412894"
 }
