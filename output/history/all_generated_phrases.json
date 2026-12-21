@@ -19511,6 +19511,27 @@
       "transliteration": "Con perdón, me suelto el pecho.",
       "category": "Forgiveness",
       "generated_at": "2026-12-21T12:05:02.412893"
+    },
+    {
+      "english": "Please call your mom now.",
+      "spanish": "Por favor, llama a tu mamá ahora.",
+      "transliteration": "Por favoR, yáma a tu MA-ma aho-ra.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T19:54:46.044197"
+    },
+    {
+      "english": "Where is your sister today?",
+      "spanish": "¿Dónde está tu hermana hoy?",
+      "transliteration": "Don-de es-ta tu er-ma-na oi?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T19:54:46.044209"
+    },
+    {
+      "english": "I’m going to visit my dad.",
+      "spanish": "Voy a ver a mi papá.",
+      "transliteration": "Boi a ver a mi pa-PÁ.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T19:54:46.044211"
     }
   ],
   "used_english": [
@@ -22515,5 +22536,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-21T12:05:02.412894"
+  "last_updated": "2026-12-21T19:54:46.044213"
 }
