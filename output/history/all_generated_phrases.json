@@ -19469,6 +19469,27 @@
       "transliteration": "Per-dón, se me pa-só la o-ra.",
       "category": "Common Expressions",
       "generated_at": "2026-12-20T15:46:26.822843"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "spanish": "Hola, mucho gusto.",
+      "transliteration": "Ola, mu-cho gus-to.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T02:20:35.468511"
+    },
+    {
+      "english": "Can you help me, please?",
+      "spanish": "¿Me ayudas, por favor?",
+      "transliteration": "Me ayu-das, por fa-vor.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T02:20:35.468521"
+    },
+    {
+      "english": "Where is the bathroom?",
+      "spanish": "¿Dónde está el baño?",
+      "transliteration": "Don-de es-ta el ba-ño?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T02:20:35.468523"
     }
   ],
   "used_english": [
@@ -22473,5 +22494,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-20T15:46:26.822845"
+  "last_updated": "2026-12-21T02:20:35.468525"
 }
