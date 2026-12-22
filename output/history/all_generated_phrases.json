@@ -19574,6 +19574,27 @@
       "transliteration": "Ka-da día cuenta, has-ta diez minutos.",
       "category": "Motivation",
       "generated_at": "2026-12-22T11:52:03.813623"
+    },
+    {
+      "english": "Hello, we have a reservation.",
+      "spanish": "Hola, tenemos una reserva.",
+      "transliteration": "Ola, tenemos una reserba.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T17:39:42.446034"
+    },
+    {
+      "english": "Is this table available for us?",
+      "spanish": "¿Esta mesa es para nosotros?",
+      "transliteration": "Esta mesa es para nosotros?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T17:39:42.446045"
+    },
+    {
+      "english": "Could we get water, please?",
+      "spanish": "¿Nos traen agua, por favor?",
+      "transliteration": "Nos traan agua, por favor?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-22T17:39:42.446047"
     }
   ],
   "used_english": [
@@ -22578,5 +22599,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-22T11:52:03.813626"
+  "last_updated": "2026-12-22T17:39:42.446048"
 }
