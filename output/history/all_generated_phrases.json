@@ -19553,6 +19553,27 @@
       "transliteration": "So-NEE-e TAM-bién, se kon-TÁ-ha ráp-ee-do.",
       "category": "Kindness",
       "generated_at": "2026-12-22T03:59:14.635183"
+    },
+    {
+      "english": "Don’t overthink, just say it.",
+      "spanish": "No lo pienses tanto, dilo.",
+      "transliteration": "No lo pienses tanto, dilo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T11:52:03.813604"
+    },
+    {
+      "english": "Make it simple, you’ll improve faster.",
+      "spanish": "Hazlo simple, vas a mejorar más rápido.",
+      "transliteration": "A-sé-lo simple, vas a mejorar más rápido.",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T11:52:03.813621"
+    },
+    {
+      "english": "Every day counts, even ten minutes.",
+      "spanish": "Cada día cuenta, hasta diez minutos.",
+      "transliteration": "Ka-da día cuenta, has-ta diez minutos.",
+      "category": "Motivation",
+      "generated_at": "2026-12-22T11:52:03.813623"
     }
   ],
   "used_english": [
@@ -22557,5 +22578,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-22T03:59:14.635185"
+  "last_updated": "2026-12-22T11:52:03.813626"
 }
