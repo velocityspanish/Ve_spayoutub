@@ -19595,6 +19595,27 @@
       "transliteration": "Nos traan agua, por favor?",
       "category": "Restaurant",
       "generated_at": "2026-12-22T17:39:42.446047"
+    },
+    {
+      "english": "Can I try this on, please?",
+      "spanish": "¿Puedo probármelo, por favor?",
+      "transliteration": "Puwedo probármelo, por favor",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T03:24:45.778242"
+    },
+    {
+      "english": "Do you have this in a smaller size?",
+      "spanish": "¿Tienen esto en talla más pequeña?",
+      "transliteration": "Tienen esto en talla más pequeña",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T03:24:45.778257"
+    },
+    {
+      "english": "Where are the fitting rooms?",
+      "spanish": "¿Dónde están los probadores?",
+      "transliteration": "Donde están los probadores",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T03:24:45.778258"
     }
   ],
   "used_english": [
@@ -22599,5 +22620,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-22T17:39:42.446048"
+  "last_updated": "2026-12-23T03:24:45.778260"
 }
