@@ -19637,6 +19637,27 @@
       "transliteration": "Don-de es-ta el hos-pi-tal de ur-hen-syas más sar-ka-no",
       "category": "Emergency",
       "generated_at": "2026-12-23T11:41:31.522793"
+    },
+    {
+      "english": "Do it anyway, you can handle it.",
+      "spanish": "Hazlo aunque dé miedo, tú puedes.",
+      "transliteration": "Asé lo aunke dé mié-do, tú pwédes.",
+      "category": "Courage",
+      "generated_at": "2026-12-23T17:33:59.419517"
+    },
+    {
+      "english": "Stay calm, then take the next move.",
+      "spanish": "Tranquilo, y haz el siguiente paso.",
+      "transliteration": "Tran-kí-lo, i asé el si-guién-te paso.",
+      "category": "Courage",
+      "generated_at": "2026-12-23T17:33:59.419534"
+    },
+    {
+      "english": "You’re allowed to start messy.",
+      "spanish": "Puedes empezar sin que salga perfecto.",
+      "transliteration": "Pué-des em-pe-sar sin ke sa-lga per-fék-to.",
+      "category": "Courage",
+      "generated_at": "2026-12-23T17:33:59.419537"
     }
   ],
   "used_english": [
@@ -22641,5 +22662,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-23T11:41:31.522794"
+  "last_updated": "2026-12-23T17:33:59.419539"
 }
