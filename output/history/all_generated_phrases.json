@@ -19658,6 +19658,27 @@
       "transliteration": "Pué-des em-pe-sar sin ke sa-lga per-fék-to.",
       "category": "Courage",
       "generated_at": "2026-12-23T17:33:59.419537"
+    },
+    {
+      "english": "Say it again, you’ll get it.",
+      "spanish": "Dilo otra vez, ya te sale.",
+      "transliteration": "Di-lo o-tra ve(z), ya te sa-le.",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T03:27:48.752705"
+    },
+    {
+      "english": "Take it easy, keep moving forward.",
+      "spanish": "Tranquilo, sigue para adelante.",
+      "transliteration": "Tran-ki-lo, si-gue pa-ra a-delan-te.",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T03:27:48.752719"
+    },
+    {
+      "english": "Your accent is fine, just speak.",
+      "spanish": "Tu acento está bien, habla.",
+      "transliteration": "Tu a-cen-to es-tá bien, ha-bla.",
+      "category": "Creativity",
+      "generated_at": "2026-12-24T03:27:48.752721"
     }
   ],
   "used_english": [
@@ -22662,5 +22683,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-23T17:33:59.419539"
+  "last_updated": "2026-12-24T03:27:48.752722"
 }
