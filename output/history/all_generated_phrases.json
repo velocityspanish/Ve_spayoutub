@@ -19679,6 +19679,27 @@
       "transliteration": "Tu a-cen-to es-tá bien, ha-bla.",
       "category": "Creativity",
       "generated_at": "2026-12-24T03:27:48.752721"
+    },
+    {
+      "english": "Say it softly, let it pass.",
+      "spanish": "Di eso suave, y déjalo pasar.",
+      "transliteration": "Di eso su-a-ve, y dé-ja-lo pa-sar.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:46:21.297596"
+    },
+    {
+      "english": "Inhale, exhale, and loosen your jaw.",
+      "spanish": "Inspira, exhala, suelta la mandíbula.",
+      "transliteration": "In-spi-ra, e-xha-la, suél-ta la man-dí-bu-la.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:46:21.297608"
+    },
+    {
+      "english": "Pause, then choose a kinder answer.",
+      "spanish": "Haz una pausa, y responde con más cariño.",
+      "transliteration": "A-zé una pau-sa, y res-pon-de con más ca-ri-ño.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-24T11:46:21.297610"
     }
   ],
   "used_english": [
@@ -22683,5 +22704,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-24T03:27:48.752722"
+  "last_updated": "2026-12-24T11:46:21.297612"
 }
