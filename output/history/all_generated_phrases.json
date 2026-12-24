@@ -19700,6 +19700,27 @@
       "transliteration": "A-zé una pau-sa, y res-pon-de con más ca-ri-ño.",
       "category": "Inner Peace",
       "generated_at": "2026-12-24T11:46:21.297610"
+    },
+    {
+      "english": "I’ll take one ticket, please.",
+      "spanish": "Quiero un billete, por favor.",
+      "transliteration": "Kiero un bi-ye-te, por fa-vor.",
+      "category": "Numbers",
+      "generated_at": "2026-12-24T17:24:41.615145"
+    },
+    {
+      "english": "Can I have two tickets, please?",
+      "spanish": "¿Me da dos billetes, por favor?",
+      "transliteration": "Me da dos bi-ye-tes, por fa-vor?",
+      "category": "Numbers",
+      "generated_at": "2026-12-24T17:24:41.615160"
+    },
+    {
+      "english": "Give me four more, please.",
+      "spanish": "Deme cuatro más, por favor.",
+      "transliteration": "De-me cua-tro más, por fa-vor.",
+      "category": "Numbers",
+      "generated_at": "2026-12-24T17:24:41.615161"
     }
   ],
   "used_english": [
@@ -22704,5 +22725,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-24T11:46:21.297612"
+  "last_updated": "2026-12-24T17:24:41.615162"
 }
