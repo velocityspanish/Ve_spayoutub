@@ -19763,6 +19763,27 @@
       "transliteration": "Kon-ti-go me sien-to koh-mo en ka-sa.",
       "category": "Love",
       "generated_at": "2026-12-25T11:41:19.130059"
+    },
+    {
+      "english": "Try again, and don’t quit now.",
+      "spanish": "Inténtalo otra vez, y no te rindas.",
+      "transliteration": "In-TEN-tah-loh O-tra rehz, ee noh teh REEN-dahs",
+      "category": "Perseverance",
+      "generated_at": "2026-12-25T17:19:40.945758"
+    },
+    {
+      "english": "You’re close, just keep moving.",
+      "spanish": "Ya estás cerca, sigue moviéndote.",
+      "transliteration": "Yah es-TAS SAR-kah, SIG-he moo-VYEN-doh-teh",
+      "category": "Perseverance",
+      "generated_at": "2026-12-25T17:19:40.945778"
+    },
+    {
+      "english": "Slow down, breathe, then continue.",
+      "spanish": "Tranquilo, respira, y sigue.",
+      "transliteration": "Tran-KEE-loh, reh-SPEE-ra, ee SIG-he",
+      "category": "Perseverance",
+      "generated_at": "2026-12-25T17:19:40.945780"
     }
   ],
   "used_english": [
@@ -22767,5 +22788,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-25T11:41:19.130061"
+  "last_updated": "2026-12-25T17:19:40.945782"
 }
