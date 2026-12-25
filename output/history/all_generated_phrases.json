@@ -19742,6 +19742,27 @@
       "transliteration": "Los e-rro-res a-yan, si-gue a-delan-te",
       "category": "Wisdom",
       "generated_at": "2026-12-25T03:13:53.079215"
+    },
+    {
+      "english": "I’m falling for you, bit by bit.",
+      "spanish": "Me estoy enamorando de ti, poco a poco.",
+      "transliteration": "Me estoy enamorando de ti, po-koh a poh-koh.",
+      "category": "Love",
+      "generated_at": "2026-12-25T11:41:19.130018"
+    },
+    {
+      "english": "Come here, I want to hold you.",
+      "spanish": "Ven acá, quiero abrazarte.",
+      "transliteration": "Ben a-ka, kwiero a-bra-sar-te.",
+      "category": "Love",
+      "generated_at": "2026-12-25T11:41:19.130057"
+    },
+    {
+      "english": "You feel like home to me.",
+      "spanish": "Contigo me siento como en casa.",
+      "transliteration": "Kon-ti-go me sien-to koh-mo en ka-sa.",
+      "category": "Love",
+      "generated_at": "2026-12-25T11:41:19.130059"
     }
   ],
   "used_english": [
@@ -22746,5 +22767,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-25T03:13:53.079217"
+  "last_updated": "2026-12-25T11:41:19.130061"
 }
