@@ -19721,6 +19721,27 @@
       "transliteration": "De-me cua-tro más, por fa-vor.",
       "category": "Numbers",
       "generated_at": "2026-12-24T17:24:41.615161"
+    },
+    {
+      "english": "You can do this, one try",
+      "spanish": "Puedes hacerlo, con un solo intento",
+      "transliteration": "Puédes a-cer-lo, con un so-lo in-ten-to",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T03:13:53.079197"
+    },
+    {
+      "english": "Slow down, you’ll hear the difference",
+      "spanish": "Baja el ritmo, y notarás la diferencia",
+      "transliteration": "Ba-ja el ri-tmo, y no-ta-rás la di-fe-ren-cia",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T03:13:53.079214"
+    },
+    {
+      "english": "Mistakes help, just keep going",
+      "spanish": "Los errores ayudan, sigue adelante",
+      "transliteration": "Los e-rro-res a-yan, si-gue a-delan-te",
+      "category": "Wisdom",
+      "generated_at": "2026-12-25T03:13:53.079215"
     }
   ],
   "used_english": [
@@ -22725,5 +22746,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-24T17:24:41.615162"
+  "last_updated": "2026-12-25T03:13:53.079217"
 }
