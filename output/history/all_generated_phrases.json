@@ -19784,6 +19784,27 @@
       "transliteration": "Tran-KEE-loh, reh-SPEE-ra, ee SIG-he",
       "category": "Perseverance",
       "generated_at": "2026-12-25T17:19:40.945780"
+    },
+    {
+      "english": "You’re not behind, just moving.",
+      "spanish": "No vas tarde, vas avanzando.",
+      "transliteration": "No vas tarde, vas avanza ndo.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T03:08:46.603526"
+    },
+    {
+      "english": "Talk to yourself kindly, like a friend.",
+      "spanish": "Háblate con cariño, como a un amigo.",
+      "transliteration": "Ablate con cariño, komo a un amigo.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T03:08:46.603537"
+    },
+    {
+      "english": "Let it go, you’ll feel lighter.",
+      "spanish": "Suelta eso, te va a aliviar.",
+      "transliteration": "Suel ta eso, te va a aliviar.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T03:08:46.603539"
     }
   ],
   "used_english": [
@@ -22788,5 +22809,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-25T17:19:40.945782"
+  "last_updated": "2026-12-26T03:08:46.603541"
 }
