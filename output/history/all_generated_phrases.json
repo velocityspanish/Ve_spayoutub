@@ -19826,6 +19826,27 @@
       "transliteration": "Relájate, ja va a salir.",
       "category": "Happiness",
       "generated_at": "2026-12-26T11:09:48.097376"
+    },
+    {
+      "english": "Just start simple, and keep going.",
+      "spanish": "Empieza con algo simple, y sigue.",
+      "transliteration": "Empie-sa con al-go sim-ple, i si-gue.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:34:58.069307"
+    },
+    {
+      "english": "Make mistakes, it’s part of learning.",
+      "spanish": "Equivocarte es normal, es parte de aprender.",
+      "transliteration": "E-ki-vo-car-te es nor-mal, es par-te de a-pren-der.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:34:58.069322"
+    },
+    {
+      "english": "Speak even when you’re not sure.",
+      "spanish": "Habla aunque no estés seguro.",
+      "transliteration": "Ha-bla aun-que no es-tés se-gu-ro.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:34:58.069324"
     }
   ],
   "used_english": [
@@ -22830,5 +22851,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-26T11:09:48.097378"
+  "last_updated": "2026-12-26T16:34:58.069326"
 }
