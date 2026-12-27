@@ -19847,6 +19847,27 @@
       "transliteration": "Ha-bla aun-que no es-tés se-gu-ro.",
       "category": "Success",
       "generated_at": "2026-12-26T16:34:58.069324"
+    },
+    {
+      "english": "Hey, you can do this—step by step.",
+      "spanish": "Oye, puedes con esto, paso a paso.",
+      "transliteration": "Oye, puedes con esto, paso a paso.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-27T02:41:46.765278"
+    },
+    {
+      "english": "Today is for practice, not perfection.",
+      "spanish": "Hoy es para practicar, no para ser perfecto.",
+      "transliteration": "Hoy es para practicar, no para ser perfecto.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-27T02:41:46.765293"
+    },
+    {
+      "english": "Keep going, even if you stumble.",
+      "spanish": "Sigue, aunque te equivoques un poco.",
+      "transliteration": "Sigue, aunque te equivoques un poco.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-27T02:41:46.765295"
     }
   ],
   "used_english": [
@@ -22851,5 +22872,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-26T16:34:58.069326"
+  "last_updated": "2026-12-27T02:41:46.765297"
 }
