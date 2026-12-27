@@ -19868,6 +19868,27 @@
       "transliteration": "Sigue, aunque te equivoques un poco.",
       "category": "Inspiration",
       "generated_at": "2026-12-27T02:41:46.765295"
+    },
+    {
+      "english": "Hey, what’s up?",
+      "spanish": "Ey, ¿qué tal?",
+      "transliteration": "Ei, ke tal?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T11:18:41.873196"
+    },
+    {
+      "english": "Good to see you again.",
+      "spanish": "Qué gusto verte otra vez.",
+      "transliteration": "Ke gusto verte otra bes",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T11:18:41.873219"
+    },
+    {
+      "english": "Hope you’re having a good day.",
+      "spanish": "Espero que estés pasando un buen día.",
+      "transliteration": "Espéro ke estés pasando un buen día",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T11:18:41.873221"
     }
   ],
   "used_english": [
@@ -22872,5 +22893,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-27T02:41:46.765297"
+  "last_updated": "2026-12-27T11:18:41.873223"
 }
