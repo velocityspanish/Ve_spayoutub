@@ -19931,6 +19931,27 @@
       "transliteration": "Me da oR-gu-llo lla-mar-te mi a-mi-go",
       "category": "Friendship",
       "generated_at": "2026-12-28T02:56:27.822773"
+    },
+    {
+      "english": "Excuse me, where is the bus stop?",
+      "spanish": "Perdón, ¿dónde está la parada del bus?",
+      "transliteration": "Per-dón, don-de es-tá la pa-ra-da del bus",
+      "category": "Travel",
+      "generated_at": "2026-12-28T13:30:18.150309"
+    },
+    {
+      "english": "Do I need a reservation?",
+      "spanish": "¿Hace falta reservar?",
+      "transliteration": "A-se faiil a re-ser-var",
+      "category": "Travel",
+      "generated_at": "2026-12-28T13:30:18.150325"
+    },
+    {
+      "english": "What’s the fastest route to downtown?",
+      "spanish": "¿Cuál es la ruta más rápida al centro?",
+      "transliteration": "Cuál es la ru-ta más rá-pi-da al cen-tro",
+      "category": "Travel",
+      "generated_at": "2026-12-28T13:30:18.150326"
     }
   ],
   "used_english": [
@@ -22935,5 +22956,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-28T02:56:27.822774"
+  "last_updated": "2026-12-28T13:30:18.150329"
 }
