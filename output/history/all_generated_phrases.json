@@ -19952,6 +19952,27 @@
       "transliteration": "Cuál es la ru-ta más rá-pi-da al cen-tro",
       "category": "Travel",
       "generated_at": "2026-12-28T13:30:18.150326"
+    },
+    {
+      "english": "Breathe, and keep going anyway.",
+      "spanish": "Respira, y sigue aunque cueste.",
+      "transliteration": "Respi-ra, i si-gue a-ún-que cues-te.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:59:36.535141"
+    },
+    {
+      "english": "Try again, you’re not done yet.",
+      "spanish": "Vuelve a intentarlo, no has terminado.",
+      "transliteration": "Vuel-ve a in-ten-tar-lo, no as ter-mi-na-do.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:59:36.535158"
+    },
+    {
+      "english": "No pasa nada, sigue avanzando.",
+      "spanish": "No pasa nada, sigue avanzando.",
+      "transliteration": "No pa-sa na-da, si-gue a-vanzan-do.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T20:59:36.535159"
     }
   ],
   "used_english": [
@@ -22956,5 +22977,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-28T13:30:18.150329"
+  "last_updated": "2026-12-28T20:59:36.535161"
 }
