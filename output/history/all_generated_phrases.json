@@ -19910,6 +19910,27 @@
       "transliteration": "Ka-da es-fu-er-so pe-que-ñ o kuen-ta, en se-ri-o",
       "category": "Hope",
       "generated_at": "2026-12-27T17:04:27.071884"
+    },
+    {
+      "english": "I’ve got you, no preguntas.",
+      "spanish": "Cuenta conmigo, sin preguntas.",
+      "transliteration": "KUEn-ta kon-mi-go, sin pre-gun-tas",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T02:56:27.822756"
+    },
+    {
+      "english": "We stick together, pase lo que pase.",
+      "spanish": "Nos mantenemos juntos, pase lo que pase.",
+      "transliteration": "Nos man-te-ne-mos huN-tos, pa-se lo ke pa-se",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T02:56:27.822772"
+    },
+    {
+      "english": "I’m proud to call you my friend.",
+      "spanish": "Me da orgullo llamarte mi amigo.",
+      "transliteration": "Me da oR-gu-llo lla-mar-te mi a-mi-go",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T02:56:27.822773"
     }
   ],
   "used_english": [
@@ -22914,5 +22935,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-27T17:04:27.071886"
+  "last_updated": "2026-12-28T02:56:27.822774"
 }
