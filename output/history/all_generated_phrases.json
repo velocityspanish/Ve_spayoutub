@@ -19973,6 +19973,27 @@
       "transliteration": "No pa-sa na-da, si-gue a-vanzan-do.",
       "category": "Strength",
       "generated_at": "2026-12-28T20:59:36.535159"
+    },
+    {
+      "english": "Wait a bit, everything will fall into place.",
+      "spanish": "Espera un poco, ya se acomoda todo.",
+      "transliteration": "Espe-ra un po-co, ya se a-co-mo-da to-do.",
+      "category": "Patience",
+      "generated_at": "2026-12-29T04:43:33.901428"
+    },
+    {
+      "english": "Take your time, no pasa nada.",
+      "spanish": "Tranquilo, tómate tu tiempo.",
+      "transliteration": "Tran-qui-lo, tó-mate tu tiem-po.",
+      "category": "Patience",
+      "generated_at": "2026-12-29T04:43:33.901443"
+    },
+    {
+      "english": "Calm down, you’ll get it soon.",
+      "spanish": "Tranquílate, ya lo vas a pillar.",
+      "transliteration": "Tran-quí-la-te, ya lo vas a pi-llar.",
+      "category": "Patience",
+      "generated_at": "2026-12-29T04:43:33.901445"
     }
   ],
   "used_english": [
@@ -22977,5 +22998,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-28T20:59:36.535161"
+  "last_updated": "2026-12-29T04:43:33.901448"
 }
