@@ -20015,6 +20015,27 @@
       "transliteration": "Gra-sias, me a-yu-das-te mu-cho",
       "category": "Common Expressions",
       "generated_at": "2026-12-29T12:53:32.911317"
+    },
+    {
+      "english": "Okay, I’ll try it again.",
+      "spanish": "Vale, lo intento otra vez.",
+      "transliteration": "Va-le, lo in-toen-to o-tra a-vez.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T18:13:51.075209"
+    },
+    {
+      "english": "No pasa nada, sigo con calma.",
+      "spanish": "No pasa nada, sigo con calma.",
+      "transliteration": "No pa-sa na-da, si-go con cal-ma.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T18:13:51.075223"
+    },
+    {
+      "english": "I’m getting better, bit by bit.",
+      "spanish": "Voy mejorando, poco a poco.",
+      "transliteration": "Boi me-jo-ran-do, po-co a po-co.",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T18:13:51.075225"
     }
   ],
   "used_english": [
@@ -23019,5 +23040,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-29T12:53:32.911332"
+  "last_updated": "2026-12-29T18:13:51.075227"
 }
