@@ -19994,6 +19994,27 @@
       "transliteration": "Tran-quí-la-te, ya lo vas a pi-llar.",
       "category": "Patience",
       "generated_at": "2026-12-29T04:43:33.901445"
+    },
+    {
+      "english": "How’s it going with you?",
+      "spanish": "¿Qué tal te va?",
+      "transliteration": "Ke tal te va",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-29T12:53:32.911299"
+    },
+    {
+      "english": "I’m running a bit late.",
+      "spanish": "Voy con un poco de retraso.",
+      "transliteration": "Voy kon un pue-ko de re-tre-so",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-29T12:53:32.911314"
+    },
+    {
+      "english": "Thanks, that really helped.",
+      "spanish": "Gracias, me ayudaste mucho.",
+      "transliteration": "Gra-sias, me a-yu-das-te mu-cho",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-29T12:53:32.911317"
     }
   ],
   "used_english": [
@@ -22998,5 +23019,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-29T04:43:33.901448"
+  "last_updated": "2026-12-29T12:53:32.911332"
 }
