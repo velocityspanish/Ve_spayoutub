@@ -20078,6 +20078,27 @@
       "transliteration": "Kiéro ablar con tu ermana",
       "category": "Family Terms",
       "generated_at": "2026-12-30T12:03:13.695954"
+    },
+    {
+      "english": "Thanks for being patient with me.",
+      "spanish": "Gracias por tener paciencia conmigo.",
+      "transliteration": "Gracias por tener pa-si-en-cia con-mi-go",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T17:53:54.224261"
+    },
+    {
+      "english": "I really appreciate your help today.",
+      "spanish": "De verdad, gracias por tu ayuda hoy.",
+      "transliteration": "De ver-dad, gra-cías por tu ayu-da oy",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T17:53:54.224276"
+    },
+    {
+      "english": "That was kind of you, thanks.",
+      "spanish": "Fue muy amable, gracias.",
+      "transliteration": "Fué muy a-ma-ble, gra-cías",
+      "category": "Gratitude",
+      "generated_at": "2026-12-30T17:53:54.224278"
     }
   ],
   "used_english": [
@@ -23082,5 +23103,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-30T12:03:13.695956"
+  "last_updated": "2026-12-30T17:53:54.224279"
 }
