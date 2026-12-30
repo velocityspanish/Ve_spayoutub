@@ -20036,6 +20036,27 @@
       "transliteration": "Boi me-jo-ran-do, po-co a po-co.",
       "category": "Confidence",
       "generated_at": "2026-12-29T18:13:51.075225"
+    },
+    {
+      "english": "Good afternoon, how’s everything going?",
+      "spanish": "Buenas tardes, ¿cómo va todo?",
+      "transliteration": "Buen-as tar-des, ¿komo va to-do?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T03:35:22.036496"
+    },
+    {
+      "english": "Nice to see you again, seriously.",
+      "spanish": "Qué gusto verte otra vez, de verdad.",
+      "transliteration": "Ke gus-to ver-te o-tra vez, de ver-dad",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T03:35:22.036507"
+    },
+    {
+      "english": "See you later, take care!",
+      "spanish": "Nos vemos luego, ¡cuídate!",
+      "transliteration": "Nos ve-mos lue-go, kui-da-te!",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T03:35:22.036509"
     }
   ],
   "used_english": [
@@ -23040,5 +23061,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-29T18:13:51.075227"
+  "last_updated": "2026-12-30T03:35:22.036512"
 }
