@@ -20057,6 +20057,27 @@
       "transliteration": "Nos ve-mos lue-go, kui-da-te!",
       "category": "Basic Phrases",
       "generated_at": "2026-12-30T03:35:22.036509"
+    },
+    {
+      "english": "Can you call my mother, please?",
+      "spanish": "¿Puedes llamar a mi mamá, por favor?",
+      "transliteration": "Puedes yamar a mi mama, por favor",
+      "category": "Family Terms",
+      "generated_at": "2026-12-30T12:03:13.695940"
+    },
+    {
+      "english": "Where’s your dad right now?",
+      "spanish": "¿Dónde está tu papá ahora?",
+      "transliteration": "Donde esta tu papa ahora",
+      "category": "Family Terms",
+      "generated_at": "2026-12-30T12:03:13.695952"
+    },
+    {
+      "english": "I want to talk to your sister.",
+      "spanish": "Quiero hablar con tu hermana.",
+      "transliteration": "Kiéro ablar con tu ermana",
+      "category": "Family Terms",
+      "generated_at": "2026-12-30T12:03:13.695954"
     }
   ],
   "used_english": [
@@ -23061,5 +23082,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-30T03:35:22.036512"
+  "last_updated": "2026-12-30T12:03:13.695956"
 }
