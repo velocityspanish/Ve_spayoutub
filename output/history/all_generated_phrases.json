@@ -20141,6 +20141,27 @@
       "transliteration": "Dian-DO-lo con SYO-ree-sa, SE-gi",
       "category": "Self Improvement",
       "generated_at": "2026-12-31T12:33:40.472236"
+    },
+    {
+      "english": "Small help, big relief for someone.",
+      "spanish": "Un pequeño favor, alivio grande para alguien.",
+      "transliteration": "Un pe-que-ño fa-vor, a-li-vio gran-de pa-ra al-guien.",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T18:01:06.832183"
+    },
+    {
+      "english": "Talk kindly, even when you disagree.",
+      "spanish": "Habla con cariño, aunque no estés de acuerdo.",
+      "transliteration": "A-bla con ca-ri-ño, aun-que no es-tés de a-cuer-do.",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T18:01:06.832194"
+    },
+    {
+      "english": "Let them go first, just this once.",
+      "spanish": "Déjalos pasar primero, solo esta vez.",
+      "transliteration": "Dé-ja-los pa-sar pri-me-ro, so-lo es-ta vez.",
+      "category": "Kindness",
+      "generated_at": "2026-12-31T18:01:06.832196"
     }
   ],
   "used_english": [
@@ -23145,5 +23166,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-31T12:33:40.472238"
+  "last_updated": "2026-12-31T18:01:06.832198"
 }
