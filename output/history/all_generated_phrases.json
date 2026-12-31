@@ -20120,6 +20120,27 @@
       "transliteration": "To-da-ví-a es tem-pra-no",
       "category": "Time",
       "generated_at": "2026-12-31T03:45:28.338362"
+    },
+    {
+      "english": "Repeat it, and it will stick.",
+      "spanish": "Repítelo, y se te quedará.",
+      "transliteration": "Repe-TEE-lo, y se TE ka-ya-RAH",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T12:33:40.472224"
+    },
+    {
+      "english": "Be patient, your mouth needs time.",
+      "spanish": "Ten paciencia, tu boca necesita tiempo.",
+      "transliteration": "Ten PA-sien-sia, tu BO-ka ne-se-si-ta TIEM-po",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T12:33:40.472234"
+    },
+    {
+      "english": "Say it with a smile, go on.",
+      "spanish": "Diéndolo con sonrisa, sigue.",
+      "transliteration": "Dian-DO-lo con SYO-ree-sa, SE-gi",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-31T12:33:40.472236"
     }
   ],
   "used_english": [
@@ -23124,5 +23145,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-31T03:45:28.338364"
+  "last_updated": "2026-12-31T12:33:40.472238"
 }
