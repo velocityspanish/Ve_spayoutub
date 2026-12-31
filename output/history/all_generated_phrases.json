@@ -20099,6 +20099,27 @@
       "transliteration": "Fué muy a-ma-ble, gra-cías",
       "category": "Gratitude",
       "generated_at": "2026-12-30T17:53:54.224278"
+    },
+    {
+      "english": "Do you have the time, please?",
+      "spanish": "¿Tienes la hora, por favor?",
+      "transliteration": "Tienes la or-ah, por fah-vor",
+      "category": "Time",
+      "generated_at": "2026-12-31T03:45:28.338344"
+    },
+    {
+      "english": "Quick, what time is it?",
+      "spanish": "Dime rápido, ¿qué hora es?",
+      "transliteration": "Di-me ra-pi-do, ke or-ah es",
+      "category": "Time",
+      "generated_at": "2026-12-31T03:45:28.338360"
+    },
+    {
+      "english": "Is it still early?",
+      "spanish": "¿Todavía es temprano?",
+      "transliteration": "To-da-ví-a es tem-pra-no",
+      "category": "Time",
+      "generated_at": "2026-12-31T03:45:28.338362"
     }
   ],
   "used_english": [
@@ -23103,5 +23124,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-30T17:53:54.224279"
+  "last_updated": "2026-12-31T03:45:28.338364"
 }
