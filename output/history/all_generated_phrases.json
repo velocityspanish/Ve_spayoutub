@@ -20162,6 +20162,27 @@
       "transliteration": "Dé-ja-los pa-sar pri-me-ro, so-lo es-ta vez.",
       "category": "Kindness",
       "generated_at": "2026-12-31T18:01:06.832196"
+    },
+    {
+      "english": "I’m just browsing, thanks.",
+      "spanish": "Solo estoy mirando, gracias.",
+      "transliteration": "So-lo es-toy mi-ran-do, gra-cias.",
+      "category": "Shopping",
+      "generated_at": "2027-01-01T03:52:23.110134"
+    },
+    {
+      "english": "This looks great on me.",
+      "spanish": "Me queda genial esto.",
+      "transliteration": "Me que-da ge-nial es-to.",
+      "category": "Shopping",
+      "generated_at": "2027-01-01T03:52:23.110145"
+    },
+    {
+      "english": "Do you have any deals today?",
+      "spanish": "¿Tienen ofertas hoy?",
+      "transliteration": "Te-né-n o-fér-tas oi.",
+      "category": "Shopping",
+      "generated_at": "2027-01-01T03:52:23.110147"
     }
   ],
   "used_english": [
@@ -23166,5 +23187,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2026-12-31T18:01:06.832198"
+  "last_updated": "2027-01-01T03:52:23.110149"
 }
