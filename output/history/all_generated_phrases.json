@@ -20204,6 +20204,27 @@
       "transliteration": "Ten-go una re-ser-va a mi nombre",
       "category": "Restaurant",
       "generated_at": "2027-01-01T13:00:15.254996"
+    },
+    {
+      "english": "Don’t back down, you can do it.",
+      "spanish": "No te eches para atrás, tú puedes.",
+      "transliteration": "No te eches para atras, tu puedes.",
+      "category": "Courage",
+      "generated_at": "2027-01-01T18:25:00.463508"
+    },
+    {
+      "english": "Say it out loud, and keep going.",
+      "spanish": "Dilo en voz alta y sigue.",
+      "transliteration": "Dilo en voz alta y sigue.",
+      "category": "Courage",
+      "generated_at": "2027-01-01T18:25:00.463524"
+    },
+    {
+      "english": "It’s okay to be nervous, go.",
+      "spanish": "No pasa nada si estás nervioso, ve.",
+      "transliteration": "No pasa nada si estas nervioso, ve.",
+      "category": "Courage",
+      "generated_at": "2027-01-01T18:25:00.463526"
     }
   ],
   "used_english": [
@@ -23208,5 +23229,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2027-01-01T13:00:15.254998"
+  "last_updated": "2027-01-01T18:25:00.463532"
 }
