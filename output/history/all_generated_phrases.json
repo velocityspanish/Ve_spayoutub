@@ -20225,6 +20225,27 @@
       "transliteration": "No pasa nada si estas nervioso, ve.",
       "category": "Courage",
       "generated_at": "2027-01-01T18:25:00.463526"
+    },
+    {
+      "english": "Use it now, don’t wait.",
+      "spanish": "Úsalo ya, no esperes.",
+      "transliteration": "U-sá-lo ya, no es-pe-res.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T03:33:52.046083"
+    },
+    {
+      "english": "Slow down, speak clearly, you’ll be fine.",
+      "spanish": "Tranquilo, habla claro, y listo.",
+      "transliteration": "Tran-qui-lo, a-bla kla-ro, y lis-to.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T03:33:52.046096"
+    },
+    {
+      "english": "Make one mistake, then try again.",
+      "spanish": "Comete un error, y vuelve a intentar.",
+      "transliteration": "Ko-mé-te un e-roor, y vuel-ve a in-ten-tar.",
+      "category": "Motivation",
+      "generated_at": "2027-01-02T03:33:52.046098"
     }
   ],
   "used_english": [
@@ -23229,5 +23250,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2027-01-01T18:25:00.463532"
+  "last_updated": "2027-01-02T03:33:52.046100"
 }
