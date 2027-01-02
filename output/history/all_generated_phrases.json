@@ -20246,6 +20246,27 @@
       "transliteration": "Ko-mé-te un e-roor, y vuel-ve a in-ten-tar.",
       "category": "Motivation",
       "generated_at": "2027-01-02T03:33:52.046098"
+    },
+    {
+      "english": "Forgive, and let the tension go.",
+      "spanish": "Perdona, y suelta la tensión.",
+      "transliteration": "Per-DÓ-na, i SUEL-ta la TEN-sión",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:40:04.020773"
+    },
+    {
+      "english": "I release this anger, right now.",
+      "spanish": "Suelto esta rabia, ahora mismo.",
+      "transliteration": "SUEL-to es-ta RA-bia, A-ra miS-mo",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:40:04.020789"
+    },
+    {
+      "english": "I’ll turn the page, con calma.",
+      "spanish": "Voy a pasar la página, con calma.",
+      "transliteration": "VOY a pa-SAR la PA-hi-na, kon KAL-ma",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:40:04.020791"
     }
   ],
   "used_english": [
@@ -23250,5 +23271,5 @@
     "don’t fix it, speak it",
     "start with one yes, always"
   ],
-  "last_updated": "2027-01-02T03:33:52.046100"
+  "last_updated": "2027-01-02T11:40:04.020793"
 }
